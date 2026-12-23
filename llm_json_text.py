@@ -9,7 +9,10 @@ from http_utils import post_json_with_retry
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 
-def call_llm_text(*, api_key: str, model: str, system_prompt: str, user_prompt: str) -> str:
+def call_llm_text(
+    *, api_key: str, model: str, system_prompt: str, user_prompt: str,
+    run_id: str = None, operation: str = "unknown",
+) -> str:
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     payload = {
         "model": model,
@@ -18,5 +21,8 @@ def call_llm_text(*, api_key: str, model: str, system_prompt: str, user_prompt: 
             {"role": "user", "content": user_prompt},
         ],
     }
-    data = post_json_with_retry(OPENROUTER_URL, json=payload, headers=headers, timeout=60)
+    data = post_json_with_retry(
+        OPENROUTER_URL, json=payload, headers=headers, timeout=60,
+        run_id=run_id, operation=operation,
+    )
     return data["choices"][0]["message"]["content"].strip()

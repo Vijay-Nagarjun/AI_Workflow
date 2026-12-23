@@ -6,11 +6,18 @@ of "high" instead of 7, a missing field, an account_type that isn't one of
 the three allowed buckets) before it reaches downstream code — instead of
 silently writing garbage into the output JSON.
 """
-from typing import List
+from typing import List, Optional
 
 from pydantic import BaseModel, Field, field_validator
 
 ALLOWED_ACCOUNT_TYPES = {"Systems Integrator (SI)", "ISV", "Enterprise End-User"}
+
+# How well the account fits Lab0's six platforms (SAP, Salesforce, NetSuite,
+# D365, ServiceNow, Workday), judged ONLY from evidence in the search results.
+#   strong -> sources show real work on/with one of those platforms
+#   weak   -> only indirect or partial evidence
+#   none   -> no evidence at all
+ALLOWED_FIT_STRENGTHS = ("strong", "weak", "none")
 
 
 class CompanyCandidate(BaseModel):
@@ -33,6 +40,7 @@ class DisambiguationResult(BaseModel):
 
 class ClassificationResult(BaseModel):
     account_type: str
+    fit_strength: str
     platforms: List[str]
     pain_point: str
     decision_maker_title: str
@@ -45,13 +53,35 @@ class ClassificationResult(BaseModel):
             raise ValueError(f"account_type {v!r} must be one of {sorted(ALLOWED_ACCOUNT_TYPES)}")
         return v
 
+    @field_validator("fit_strength", mode="before")
+    @classmethod
+    def fit_strength_known(cls, v):
+        # Tolerate "Strong", " weak " etc., but nothing outside the three values.
+        normalised = str(v).strip().lower()
+        if normalised not in ALLOWED_FIT_STRENGTHS:
+            raise ValueError(
+                f"fit_strength {v!r} must be exactly one of {list(ALLOWED_FIT_STRENGTHS)}"
+            )
+        return normalised
+
 
 class QualityResult(BaseModel):
     specificity_score: int = Field(ge=0, le=10)
     relevance_score: int = Field(ge=0, le=10)
     tone_score: int = Field(ge=0, le=10)
+
+    # Advisory only: these do not automatically trigger regeneration.
     generic_phrases_flagged: List[str] = Field(default_factory=list)
-    suggested_improvement: str
+
+    # Genuine problems that must be fixed before approval.
+    blocking_issues: List[str] = Field(default_factory=list)
+
+    suggested_improvement: str = ""
+
+    # Set by quality_checker.check_email_quality (not by the model) when the
+    # account is a weak/no fit and the model's relevance score was capped.
+    relevance_capped: bool = False
+    relevance_score_raw: Optional[int] = None
 
 
 class GroundingResult(BaseModel):

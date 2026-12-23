@@ -29,11 +29,18 @@ def call_llm_json(
     user_prompt: str,
     schema: Type[T],
     max_attempts: int = 3,
+    run_id: str = None,
+    operation: str = "unknown",
 ) -> T:
     """
     Returns a validated instance of `schema`. Retries up to
     `max_attempts` total model calls, feeding back the parse/validation
     error each time, before giving up with LlmJsonFailed.
+
+    Each of these `max_attempts` is its own full HTTP call (with its own
+    internal retries inside post_json_with_retry) -- run_id/operation
+    are passed through so every one of them shows up in
+    outputs/api_call_events.csv.
     """
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
     messages = [
@@ -43,12 +50,17 @@ def call_llm_json(
 
     last_error = ""
     for attempt in range(1, max_attempts + 1):
+        # This OpenRouter model does not support response_format. JSON is
+        # requested in the system prompt, then parsed and schema-validated
+        # below; malformed output is handled by the existing retry loop.
         payload = {
             "model": model,
             "messages": messages,
-            "response_format": {"type": "json_object"},
         }
-        data = post_json_with_retry(OPENROUTER_URL, json=payload, headers=headers, timeout=60)
+        data = post_json_with_retry(
+            OPENROUTER_URL, json=payload, headers=headers, timeout=60,
+            run_id=run_id, operation=operation,
+        )
         raw_text = data["choices"][0]["message"]["content"]
 
         try:

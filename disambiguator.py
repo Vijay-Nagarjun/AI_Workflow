@@ -1,13 +1,12 @@
 """
 Step 1.5: Company-name disambiguation.
 
-This is the fix for the CRED problem: given a raw name the user typed,
-search it and ask the model whether that name plausibly refers to more
-than one real organization. Always returns at least one candidate (full
-name + a one-line descriptor) so the caller can show a picker/confirmation
-step BEFORE running classification on the wrong company.
+Searches a raw company name, asks the model to identify plausible real-world
+organizations, and returns one or more candidates for the user to confirm.
 """
 import os
+
+from model_config import OPENROUTER_MODEL
 
 from dotenv import load_dotenv
 
@@ -18,15 +17,13 @@ from search import search_company
 load_dotenv()
 
 OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
-MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free"
+MODEL = OPENROUTER_MODEL
 
 SYSTEM_PROMPT = """You are helping disambiguate a company name before researching it.
 
 Given a company name as typed by a user, and raw web search snippets for
 that name, decide whether the snippets plausibly refer to more than one
-distinct real-world organization (for example "CRED" the Indian fintech
-rewards app vs. some unrelated company or acronym that also matches
-"CRED").
+distinct real-world organization.
 
 List every distinct organization the snippets could plausibly refer to,
 each with its full/canonical name and a short one-line descriptor (what
@@ -44,19 +41,19 @@ Return ONLY valid JSON, no other text, in this exact shape:
 """
 
 
-def resolve_company(raw_name: str) -> DisambiguationResult:
-    """
-    Returns a DisambiguationResult with >=1 candidate. Raises if the raw
-    name returns no search results at all (nothing to disambiguate or
-    research from).
-    """
+def resolve_company(raw_name: str, run_id: str = None) -> DisambiguationResult:
+    """Return a validated candidate list for a raw company name."""
     if not OPENROUTER_API_KEY:
         raise RuntimeError(
             "OPENROUTER_API_KEY not found. Check your .env file has a line like: "
             "OPENROUTER_API_KEY=sk-or-xxxx"
         )
 
-    search_results = search_company(raw_name)
+    search_results = search_company(
+        raw_name,
+        run_id=run_id,
+        operation="disambiguation_search",
+    )
     if not search_results:
         raise RuntimeError(
             f"No search results for '{raw_name}' -- can't disambiguate or research it."
@@ -74,6 +71,8 @@ def resolve_company(raw_name: str) -> DisambiguationResult:
         system_prompt=SYSTEM_PROMPT,
         user_prompt=user_prompt,
         schema=DisambiguationResult,
+        run_id=run_id,
+        operation="disambiguation_llm",
     )
 
 
@@ -83,5 +82,8 @@ if __name__ == "__main__":
     name = sys.argv[1] if len(sys.argv) > 1 else "CRED"
     result = resolve_company(name)
     print(f"ambiguous={result.ambiguous}")
-    for c in result.candidates:
-        print(f"  - {c.full_name} ({c.descriptor}) confidence={c.confidence:.2f}")
+    for candidate in result.candidates:
+        print(
+            f"  - {candidate.full_name} ({candidate.descriptor}) "
+            f"confidence={candidate.confidence:.2f}"
+        )
