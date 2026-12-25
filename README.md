@@ -1,189 +1,149 @@
-# Lab0 Account Intel & Outreach Generator
+# Lab0 Prospecting Agent
 
-A GTM workflow built specifically for [Lab0](https://lab0.ai) — an AI company that accelerates enterprise software implementations (Salesforce, SAP, NetSuite, D365, ServiceNow, Workday).
+An AI research-and-outreach pipeline built around [Lab0](https://lab0.ai), a company whose AI agents speed up enterprise software implementations (SAP, Salesforce, NetSuite, Dynamics 365, ServiceNow, Workday).
 
-The tool takes a company name, researches it on the web, classifies it as a prospect type, infers their implementation pain, drafts a personalised cold email in Lab0's voice, and runs two checks before the email goes out: one for quality, one for factual accuracy.
+Give it a company name. It researches the company on the web, decides whether the company is a real prospect for those six platforms, and, only if there is something to say, drafts a cold email. Two checkers then review the draft: one for quality, one for claims the research does not support. Every run and every API call is logged, and an Excel dashboard is built from the logs.
 
----
+I built it as a product-analytics case: the pipeline is the product, and the logs are how I measure whether it works. The write-up is in the case study (linked below).
 
-## The Problem It Solves
-
-Lab0's GTM team needs to reach systems integrators (SIs), ISVs, and enterprise teams — but writing personalised outreach at scale is slow. Manual research per company takes 30–60 minutes. Generic emails don't get replies.
-
-This tool cuts that to under 2 minutes per company, with outreach grounded in real web data — not hallucinated facts.
-
----
-
-## How It Works
+## How it works
 
 ```
 Company name
-     ↓
-Web search (Tavily API) — pulls real snippets about the company
-     ↓
-Classifier — account type (SI / ISV / Enterprise), platform signals,
-             implementation pain, right decision-maker title,
-             recent signal to reference
-     ↓
-Email writer — personalised cold email in Lab0's voice (<120 words),
-               connected to a specific pain, low-friction CTA
-     ↓
-Quality checker — scores specificity, relevance, tone (1–10);
-                  regenerates with feedback if any score < 7
-     ↓
-Grounding checker — lists every specific claim (dollar figure,
-                    named project, date) and verifies it exists
-                    in the search results; flags and rewrites
-                    if anything is invented
-     ↓
-Output: account brief (JSON) + final email + quality scores
+   -> Disambiguation     (is the name ambiguous? ask which organisation)
+   -> Research search    (Tavily; query names the six platforms)
+   -> Classification     (account type, fit strength, platforms, pain point, decision-maker)
+   -> Fit gate           (strong / weak / none; "none" skips the email)
+   -> Email draft
+   -> Quality check      (specificity, relevance, tone, blocking issues)
+   -> Grounding check    (flags claims the search results do not support)
+   -> Regenerate up to 2 times if a check fails
+   -> Saved output + metrics row + API-call log
 ```
 
-**Disambiguation step** (runs before research): if the company name could refer to more than one real organisation (e.g. "CRED" — fintech app vs. unrelated entities), the tool shows options and asks you to pick before proceeding.
+- **Fit strength** is judged only from the retrieved sources. If the sources are silent about a company's enterprise software, the verdict is `weak` (unverified), not `none`.
+- **Weak-fit emails** are flagged for human review and are never counted as ready to send.
+- **Ready to send** means the email passed both checks and the company is a strong fit.
 
----
+## Results (41 companies)
 
-## What I Found Building This
-
-I ran the pipeline on 10 real Indian SIs and ISVs — Persistent Systems, Mphasis, Hexaware, Coforge, Wipro, CRED, Amul, Titan International, Saint-Gobain, and Infosys BPM — and read every output by eye. Ten real bugs surfaced, documented in [`DEBUG_LOG.md`](./DEBUG_LOG.md).
-
-The two most serious:
-
-**Fabricated facts (Titan International).** The classifier correctly said "weak fit — no evidence of enterprise platform implementation work." The email then stated a "$42M ERP modernisation across 16 plants" and a "Des Moines plant POC" — neither existed in the search results. The quality checker scored it 9/10 and missed it entirely, because it judges phrasing, not whether claims are real. Fix: added a separate grounding checker that shows the email and the actual account intel to the model and asks it to list any claim not supported by the data. Verified by reconstructing the exact failure in a mocked test.
-
-**Wrong entity (CRED).** Search results for "CRED" pulled snippets for a different organisation. The classifier ran with it and tagged CRED as a Salesforce SI. Fix: added a disambiguation step that checks whether the name is ambiguous before researching it, and saves raw search results alongside every output so the pipeline is auditable.
-
-Full list of all 10 bugs and fixes: [`DEBUG_LOG.md`](./DEBUG_LOG.md).
-
----
-
-## Tech Stack
-
-| Component | Technology |
+| Metric | Result |
 |---|---|
-| Search | Tavily API (real web results, not hallucinated context) |
-| LLM | OpenRouter (free tier) / Anthropic Claude API |
-| Validation | Pydantic — schema validation on every LLM JSON output |
-| Reliability | HTTP retry + exponential backoff on all API calls |
-| UI | Streamlit (optional) or terminal (main.py) |
-| Backend | Python, FastAPI (for API mode) |
+| Runs that saved an output | 41 of 41 |
+| Passed quality and grounding | 31 of 41 (75.6%) |
+| Went through the fit gate | 27 (18 strong, 9 weak, 0 none) |
+| Ready to send, of fit-gated runs | 18 of 27 (66.7%) |
+| Strong-fit emails validated | 18 of 18 |
+| Weak-fit emails validated | 0 of 9 |
+| Avg API calls per company | 9.3 (14.6 including failed and duplicate runs) |
+| Avg agent time per company | about 5 minutes |
 
----
+What the data showed:
 
-## Project Structure
+- **The checkers separate good fits from bad ones.** Every strong-fit email passed. No weak-fit email did, even after two rewrites.
+- **Grounding is the bottleneck.** Strong-fit drafts passed the quality check on the first try every time, but passed grounding only 44% of the time. Rewrites rescued all 10 strong-fit runs that needed one.
+- **Rewriting weak-fit emails is wasted work.** Weak-fit runs used about 13 API calls and 535 seconds, against about 9 calls and 287 seconds for strong fits, and quality only moved from 5.6 to 6.2. The data suggests capping or skipping regeneration for weak fits.
+- **Decisions are stable, wording is not.** Across 3 repeat runs each of Asian Paints (strong fit) and Marico (weak fit), the fit verdict and platforms matched every time and quality scores moved by about 0.2 points, while email text overlap was only 0.20 to 0.29. This stability test is a proxy for retention; it is not real user retention.
+- **Failures cost real calls.** About 36% of all API calls went to runs that failed or were repeated.
 
-```
-lab0-gtm-workflow/
-├── main.py                  # Terminal runner — input company, get output
-├── app.py                   # Streamlit UI
-├── search.py                # Tavily web search
-├── disambiguator.py         # Checks if company name is ambiguous
-├── classifier.py            # Account type + pain + decision-maker
-├── email_writer.py          # Email draft + quality loop + grounding loop
-├── quality_checker.py       # Scores specificity, relevance, tone
-├── grounding_checker.py     # Verifies claims against search results
-├── schemas.py               # Pydantic models for all LLM outputs
-├── llm_json.py              # LLM call + parse + validate + retry
-├── http_utils.py            # Retry/backoff wrapper for all HTTP calls
-├── lab0_facts.py            # Lab0's own product description (shared constant)
-├── outputs/                 # Saved JSON outputs per company
-├── DEBUG_LOG.md             # Full bug log — what broke, how it was found, fix
-└── .env.example             # API key template
-```
+### A comparison to read with care
 
----
+Runs from before the fit gate existed look much better on paper (grounding pass rate 100% against 30%), but that gap is mostly company mix, not a regression. Every earlier run was a Systems Integrator, and the later runs also include ISVs and enterprise end-users, which have thinner public footprints. The checkers were also updated (made fit-aware) in the later version. The dashboard's "Before vs After Gate" sheet shows the like-for-like Systems Integrator comparison and says the same.
+
+## A bug that shaped the design
+
+Early on the fit gate labelled Marico "no fit" and skipped it, because the search results never mentioned SAP or Salesforce. Search snippets rarely cover a company's internal software, so silence should mean "unverified", not "no". I changed the classifier so `weak` is the default when evidence is missing and `none` is rare, and made the research search name the six platforms. Marico now gets a weak-fit verdict and an email flagged for review.
+
+Earlier bugs, including a fabricated "$42M ERP modernisation" claim that the quality checker scored 9/10 (which led to the separate grounding checker) and a wrong-entity match on CRED (which led to the disambiguation step), are in [`DEBUG_LOG.md`](./DEBUG_LOG.md).
+
+## Limitations
+
+- The fit verdict was not checked against ground truth. "Strong" means the model said strong.
+- The 41 companies were hand-picked and are mostly Indian enterprises. The sample is small.
+- The fit gate never skipped a company in this dataset, so that path is untested at scale.
+- Both providers ran on free tiers. Dollar costs in the dashboard are illustrative estimates based on assumed token counts and prices, not measured spend.
+- Free-tier rate limits (about 50 OpenRouter requests a day) shaped how the runs were done.
+- Some early runs predate the fit gate and some ran on uncommitted code.
+- The stability test covers two companies. A third (TCS) produced only one successful run and is excluded.
 
 ## Setup
 
-**1. Clone the repo**
 ```bash
-git clone https://github.com/yourusername/lab0-gtm-workflow.git
-cd lab0-gtm-workflow
-```
-
-**2. Install dependencies**
-```bash
+git clone <your-repo-url>
+cd <repo-folder>
+python -m venv .venv
+.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
+cp .env.example .env              # Windows: copy .env.example .env
 ```
 
-**3. Add your API keys**
-```bash
-cp .env.example .env
-# Edit .env and add:
-# TAVILY_API_KEY=your_key_here        → free at tavily.com
-# OPENROUTER_API_KEY=your_key_here    → free at openrouter.ai
-#   (or ANTHROPIC_API_KEY if using Claude directly)
+Edit `.env`:
+
+```
+TAVILY_API_KEY=your_key            # tavily.com
+OPENROUTER_API_KEY=your_key        # openrouter.ai
+OPENROUTER_MODEL_PRIMARY=          # optional; defaults to a free model set in model_config.py
 ```
 
-**4. Run in terminal**
-```bash
-python main.py
-# Enter company name when prompted
-```
+## Usage
 
-**5. Run with Streamlit UI (optional)**
+**One company, with a UI**
+
 ```bash
 streamlit run app.py
 ```
 
----
+**A preset batch from the terminal**
 
-## Example Output
-
-**Input:** `Persistent Systems`
-
-**Account brief (classifier output):**
-```json
-{
-  "account_type": "Systems Integrator (SI)",
-  "platforms": ["Salesforce", "Microsoft Dynamics 365", "ServiceNow"],
-  "implementation_pain": "Long delivery timelines on multi-platform implementations; manual testing and documentation overhead",
-  "decision_maker_title": "VP / Head of Delivery",
-  "recent_signal": "Expanded Salesforce practice in 2024, hiring delivery leads across North America"
-}
+```bash
+python main.py --batch my_batch --companies full
 ```
 
-**Email (after quality + grounding checks passed):**
-```
-Subject: Cutting Persistent's implementation timelines — worth 15 minutes?
+`--companies regression` runs the small same-companies set used for before/after checks.
 
-Hi [Name],
+**Build the Excel dashboard** (reads `outputs/metrics_log.csv` and `outputs/api_call_events.csv`)
 
-Persistent's Salesforce practice has grown fast — but long delivery 
-timelines and manual testing overhead tend to grow with it.
-
-Lab0 deploys AI agents that handle discovery, planning, configuration, 
-and testing across Salesforce, D365, and ServiceNow implementations. 
-Customers typically go live in days rather than months.
-
-Worth a 15-minute call to see if it fits what your delivery team is 
-working on?
-
-[Signature]
+```bash
+python build_dashboard.py
 ```
 
----
+Sheets: Raw Data, KPI Summary, Funnel, Fit Cohort, Before vs After Gate, Cohort (Batch), Cost by Stage. Formulas are live, and values are stored if LibreOffice is installed (otherwise open the file in Excel and save once).
 
-## Known Limitations
+**Other tools**
 
-- **CTA genericness** — the free-tier model occasionally defaults to formulaic closers even after the rejection loop. The email stays accurate and grounded; only the CTA can be formulaic. A stronger model (Claude Sonnet) largely eliminates this.
-- **Grounding checker ceiling** — the checker and the writer run on the same model. Subtle hallucinations (slightly wrong numbers, imprecise descriptions) can slip through. A stronger model as the checker would catch more.
-- **Thin web presence** — companies with minimal online footprint produce weaker classifications. A LinkedIn search step would improve this; not yet built.
-- **Rate limit on OpenRouter free tier** — 50 requests/day shared across all free models. Add $10 credits to unlock 1,000/day, or switch to Claude API directly (costs cents per company at these text lengths).
+```bash
+python dedupe_runs.py                  # dry run: lists duplicate runs per company
+python dedupe_runs.py --apply          # delete them (backs up the CSVs first)
+python repeat_run_stability.py --companies "Marico Limited" --repeats 3
+```
 
-Full details: [`DEBUG_LOG.md`](./DEBUG_LOG.md).
+## Project structure
 
----
+```
+app.py                  Streamlit UI
+main.py                 Terminal batch runner
+pipeline.py             Shared pipeline stages used by both
+search.py               Tavily search (generic and platform-focused queries)
+disambiguator.py        Checks whether a company name is ambiguous
+classifier.py           Account type, fit strength, platforms, pain point, decision-maker
+email_writer.py         Email draft + quality and grounding loops
+quality_checker.py      Scores specificity, relevance, tone
+grounding_checker.py    Verifies claims against the search results
+schemas.py              Pydantic models for every LLM output
+llm_json.py             LLM call, parse, validate, retry
+http_utils.py           Retry and backoff wrapper for all HTTP calls
+call_event_logger.py    One row per API call attempt
+metrics_logger.py       One row per company run
+model_config.py         Single place that sets the model
+build_dashboard.py      Builds outputs/dashboard.xlsx
+dedupe_runs.py          Keeps one run per company
+repeat_run_stability.py Repeat-run stability test
+DEBUG_LOG.md            Bugs found and fixed
+outputs/                Logs, per-company JSON, dashboard
+```
 
-## Why I Built This
+## Documents
 
-This is a GTM workflow I built as part of preparing to apply for Lab0's Founding GTM role. The goal was to build something actually useful for their sales motion — not a demo, but a tool I'd hand to a founder and say "run this before your next outreach campaign."
-
-The debug log documents what broke when I ran it on real companies. I think the failures are as interesting as the parts that worked.
-
----
-
-## Author
-
-**Vijay Nagarjun Savvasere**  
-[LinkedIn](https://linkedin.com/in/vijay-nagarjun-savvasere-583998238/) · [Portfolio](https://foundersofficeportfolio.netlify.app/)
+- Case study: *(add link)*
+- Dashboard: `outputs/dashboard.xlsx`
+- Bug log: [`DEBUG_LOG.md`](./DEBUG_LOG.md)
