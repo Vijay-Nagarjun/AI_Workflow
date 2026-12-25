@@ -13,3 +13,35 @@ Validation performed locally:
 - A mocked `call_llm_json` test confirmed that the request payload omits `response_format` and the returned JSON still passes Pydantic validation.
 
 Not performed: a live OpenRouter/Tavily request. Add your own API keys in `.env` and test one company before running a full batch.
+# Patch notes
+
+## Dec 2026: fit-gate fix, logging and dashboard tooling
+
+Commit: `<new commit hash>`
+
+Changes by file:
+
+1. `classifier.py`: `weak` is now the default fit verdict when the sources do not show strong evidence; `none` is reserved for cases where the sources positively show the company is not a prospect. Weak-fit pain points start with "Weak fit (unverified):".
+2. `search.py`: new `focus_platforms` option puts SAP, Salesforce, NetSuite, Dynamics 365, ServiceNow and Workday in the research query, and trims long descriptors to stay under Tavily's query limit. Disambiguation keeps the generic query.
+3. `pipeline.py`: the research step passes `focus_platforms=True`; the skip reason names the six platforms.
+4. `app.py`: banners and the brief row name the six platforms instead of "Lab0's platforms".
+5. `build_dashboard.py`: ready-to-send rate is measured against fit-gated runs; new Fit Cohort and Before vs After Gate sheets; Cost by Stage splits runs in the log from all calls and adds an editable paid-rate estimate; values are stored in the workbook when LibreOffice is available; pandas 4 warning fixed.
+6. `dedupe_runs.py` (new): keeps one run per company, dry run by default, backs up the CSVs. `delete_old_run.py` (new): removes a single run.
+7. `requirements.txt`: added `pandas` and `openpyxl`. `.env.example`: fixed the merged key line and added `OPENROUTER_MODEL_PRIMARY`.
+
+Validation performed:
+
+* Re-ran Marico Limited: now classified `weak`, email drafted and flagged for review.
+* Ran 41 companies (one run each after deduplication); rebuilt the dashboard and checked its totals against the raw log.
+* Repeat-run stability test on Asian Paints and Marico (3 runs each).
+
+Not performed:
+
+* A seeded grounding test (an email with a known invented claim that must be flagged).
+* Fixes for the open issues listed in `DEBUG_LOG.md` (JSON fence stripping, error-body handling, `code_version` dirty flag, HTML escaping).
+
+---
+
+## Earlier patch: OpenRouter 400 and pipeline module consistency
+
+(your existing notes, unchanged)
