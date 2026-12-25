@@ -1,0 +1,67 @@
+{
+  "company": "Asian Paints Limited",
+  "descriptor": "Indian multinational paint manufacturing company headquartered in Mumbai, India; one of the largest paint manufacturers in India.",
+  "timestamp": "2026-12-24T07:34:00.523388+00:00",
+  "search_results": [
+    {
+      "title": "SAP Success story: Asian Paints: Enabling Real-Tim... - SAP Community",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-members/sap-success-story-asian-paints-enabling-real-time-analytics/ba-p/13081761",
+      "content": "Authored by Ramesh Nair, Chief Manager IT, Asian Paints\n\nFounded as a partnership firm by four friends in 1942, Asian Paints Limited has come a long way. Today, the company is India\u2019s largest and Asia\u2019s third largest manufacturer and supplier of decorative and industrial coatings. Asian Paints operates 25 plants in 17 countries, supplying paint and ancillary products to consumer and commercial markets. [...] Talking more about this switch from conventional methods of data management to SAP\u2019s path breaking real-time analysis platform, Harish Lade, General Manager IT, at Asian Paints says,\u201d Our Company has long been an early adopter of the most promising and relevant new technologies.\u201d\n\nAsian Paints as a company firmly believes in maintaining the competitive advantage by leveraging IT technology by partnering with IT Thought Leaders in the market."
+    },
+    {
+      "title": "Asian Paints Limited - Official Website & Contact",
+      "url": "https://officialpedia.com/directory/asian-paints-limited",
+      "content": "# Asian Paints Limited\n## About\nAsian Paints Limited is an Indian multinational paint company founded in 1942 and headquartered at Asian Paints House, Santacruz (East), Mumbai. It is listed on the NSE and BSE and is India's largest paint company.\n### Products\n- Interior and exterior wall paints\n- Wood finishes and enamels\n- Waterproofing solutions\n- Industrial and automotive coatings, including through joint ventures with PPG\n- Home decor, including kitchens, bath fittings, furnishings and lighting"
+    },
+    {
+      "title": "Asian Paints",
+      "url": "https://tavily.com/knowledge/company/LvBtFTXAlOzS",
+      "content": "# Asian Paints\nWebsite: www.asianpaints.com\nLegal name: Asian Paints Limited\nIndustry: Manufacturing\nHeadquarters: Mumbai, Maharashtra, India\nLinkedIn: www.linkedin.com/company/asian-paints \u00b7 773,302 followers\n\nDescription: They say home is where the heart is. Which is why, since 1942, we\u2019ve been helping customers transform empty properties to homes by dressing them up in warm hues, pastel shades and cool colours, to create spaces that truly represent you. Asian Paints has a lot of identities. [...] We have been India\u2019s largest paint company for almost 50 years and are part of the top 10 decorative paint companies worldwide. We have operations in 14 countries, and manufacturing facilities in 27 global locations. [...] \n## Locations\n- Headquarters: Asian Paints House, 6A Shantinagar, Santacruz (East), Mumbai, Maharashtra 400055, IN\n- Offices (10 of 15):\n  - Asian Paints Bangladesh Ltd, House # 428 A, Road # 30, New DOHS ,Mohakhali, Dhaka, 1206, BD\n  - 6A, Shantinagar, Santacruz (E),; Mumbai, Maharashtra 400 055, India\n  - 6-A, Shanti Nagar, Vakola, Santacruz East; Mumbai, Maharashtra, India\n  - Giza, EG\n  - Addis Ababa, ET\n  - Honiara, SB\n  - Sitra, BH\n  - Hetauda, NP\n  - Port Vila, VU\n  - Panadura, LK"
+    },
+    {
+      "title": "Asian Paints\uff08Indian paint manufacturer\uff09_Baiduwiki",
+      "url": "https://baike.baidu.com/en/item/Asian%20Paints/7292615",
+      "content": "Asian Paints is India's largest paint and coatings manufacturer. Founded in 1942 and headquartered in\n\nMaharashtra, it is a leader in India's coatings industry and ranks eighth among global coatings manufacturers (2025) and second in Asia. [...] \n# Company Overview\nAsian Paints Limited (APL) is an India n paint company and ranks among the top ten manufacturers of decorative coatings. Founded in 1942 as a small partnership, the company is headquartered in\n\nMumbai,Maharashtra. It is India's largest paint company and one of the world's leading decorative coatings companies.\n\n2"
+    },
+    {
+      "title": "Top 10 Paint Companies in India - Business Mavericks",
+      "url": "https://businessmavericks.org/top-10-paint-companies-in-india",
+      "content": "# Top 10 Paint Companies in India\n## 1. Asian Paints\nAsian Paints Ltd is an Indian multinational paint company headquartered in Mumbai. The company is engaged in the manufacture, sale and distribution of paints, coatings, home furnishing and bathroom products and provision of related services. Asian Paints is India\u2019s largest and Asia\u2019s third-largest paint manufacturer. Asian Paints is the holding company of Berger International. The company generated a turnover of 18,516.86 crores and a profit of  3,052.51 crores in the financial year 2020-21. [...] The company has been the market leader in paint since 1967. Today, it is twice the size of any other paint company in India. Asian Paints manufactures a wide range of paints for decorative and industrial use. Asian Paint is the largest paint company in India. The company operates in 15 countries and has 26 paint manufacturing facilities worldwide, serving consumers in over 60 countries.\n\nThe Company is Ranked 1st in the List of Top 10 Paint Companies in India in terms of  Profit."
+    }
+  ],
+  "classification": {
+    "account_type": "Enterprise End-User",
+    "fit_strength": "strong",
+    "platforms": [
+      "SAP"
+    ],
+    "pain_point": "speed",
+    "decision_maker_title": "Chief Information Officer (CIO)",
+    "recent_signal": "SAP Community success story authored by Asian Paints' Chief Manager IT describing the company's adoption of SAP real-time analytics, signaling active enterprise-software investment across its 25 plants / 17 countries footprint."
+  },
+  "email": "Ramesh Nair\u2019s SAP Community post on Asian Paints\u2019 real-time analytics adoption shows how seriously you treat enterprise software. Scaling that across 25 plants and 17 countries makes implementation speed a constant constraint.\n\nLab0 builds AI agents that cut enterprise software implementation time from months to days by handling discovery, planning, configuration, testing, and change requests for SAP, Salesforce, NetSuite, D365, ServiceNow, and Workday.\n\nOpen to a brief call about your SAP environment?",
+  "quality": {
+    "specificity_score": 8,
+    "relevance_score": 8,
+    "tone_score": 7,
+    "generic_phrases_flagged": [
+      "shows how seriously you treat enterprise software",
+      "implementation speed a constant constraint",
+      "cut enterprise software implementation time from months to days",
+      "Open to a brief call about your SAP environment?"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Soften the opening to avoid sounding presumptive about the prospect's motivations, and tie the CTA more closely to their multi-plant, multi-country SAP footprint rather than a generic brief call.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 2,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

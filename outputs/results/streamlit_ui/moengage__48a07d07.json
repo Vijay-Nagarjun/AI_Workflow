@@ -1,0 +1,68 @@
+{
+  "company": "MoEngage",
+  "descriptor": "Enterprise customer engagement and cross-channel marketing platform provider.",
+  "timestamp": "2026-12-23T06:42:56.894650+00:00",
+  "search_results": [
+    {
+      "title": "MoEngage Is A Strong Performer in The Forrester Wave\u2122: Cross-Channel Marketing Hubs, Q4 2026 | MoEngage",
+      "url": "https://www.moengage.com/blog/forrester-cross-channel-marketing-hubs-q4-2026",
+      "content": "# MoEngage Is A Strong Performer in The Forrester Wave\u2122: Cross-Channel Marketing Hubs, Q4 2026\n## Where MoEngage landed in The Forrester Wave\u2122\nThe report notes that MoEngage suits enterprises seeking marketer-friendly innovation, AI-powered decisioning, and strong mobile engagement without the cost and complexity of larger enterprise marketing suites.\n\nWe believe that describes the buyer we build for: a team that wants enterprise-grade engagement and a platform its marketers will actually use. [...] \n## A Roadmap Built With Customers\nUnder the hood, Merlin Agent Harness, a shared workspace, helps marketers and agents collaborate. It brings an agent builder, tools that analyze data and create campaigns and flows inside MoEngage, connectors to the rest of the stack, and a Context Hub where teams codify their brand. \n\nWe are excited about the possibilities that AI Decisioning offers to our customers, and I believe we\u2019re still scratching the surface here \u2013 the possibilities are limitless. [...] \n## Enterprise Brands can Switch to MoEngage Without Losing A Year\nMoUpgrade is our answer to that problem, and it is separate from anything Forrester evaluated. AI migration agents convert customer and event data, segments, and campaigns into MoEngage formats. A dedicated migration manager and a certified agency partner map your data, campaigns, and workflows. Both platforms stay live while MoEngage takes over, and credits offset the cost of running two systems. More than 350 brands have switched."
+    },
+    {
+      "title": "January 2026 - MoEngage",
+      "url": "https://moengage.com/docs/user-guide/release-notes/2026/january-2026",
+      "content": "# January 2026\n## \u200b New Enterprise Integrations\nMoEngage has now expanded its ecosystem with the following new integrations across sales, support, and data teams to provide a unified source of truth and faster campaign execution:\n* Microsoft Dynamics 365 Sales: Align sales and marketing by nurturing prospects based on pipeline stages and providing sales teams with visibility into marketing engagement. For more information, refer to Microsoft Dynamics 365 Sales. [...] \n* Microsoft Dynamics 365 Customer Service: Protect brand reputation by automatically suppressing promotional campaigns for users with open high-priority support tickets. For more information, refer to Microsoft Dynamics 365 Customer Service.\n* Kafka: Stream high-volume events directly into MoEngage in real-time to trigger immediate, high-reliability campaigns. For more information, refer to Kafka. [...] \n* Adobe Experience Platform (AEP) [Paid Add-on]: Sync MoEngage engagement data (clicks, opens) back to Adobe\u2019s CDP to power real-time personalization. For more information, refer to Send MoEngage events to Adobe.\n* Microsoft Dynamics 365 Sales (Stream) [Paid Add-on]: Empower sales teams with real-time intent signals by updating them the moment a lead interacts with a marketing campaign. For more information, refer to Stream Events to Microsoft D365 Sales."
+    },
+    {
+      "title": "Introducing MoEngage\u2019s Native Salesforce Integration",
+      "url": "https://www.moengage.com/blog/amplify-customer-value-and-engagement-with-native-moengage-salesforce-integration",
+      "content": "# Amplify Customer Value and Engagement with Native MoEngage Salesforce Integration\n## Introducing MoEngage\u2019s Native Salesforce Integration\nMoEngage is the first cross-channel customer engagement platform (CEP) to launch a native Salesforce CRM integration, certified and listed on the Salesforce AppExchange.\n\nThis integration provides a seamless bidirectional data sync, empowering marketers to:\n- Send contacts, activities, lead status, and custom events from Salesforce to MoEngage\n<!--THE END-->\n- Send engagement data from MoEngage to Salesforce CRM [...] \n## Key benefits to customers\n- Enhanced Personalization: Leverage rich customer data from Salesforce in omnichannel campaigns to deliver a more tailored customer experience.\n- Real-Time Campaign Triggers: Automatically activate campaigns based on changes in customer data (e.g., purchase behavior, tier upgrades, contact info updates), ensuring that engagement is always relevant and timely. [...] \n- Improved Data Sync for Business Insights: Beyond marketing, bidirectional data sync ensures that MoEngage\u2019s campaign data is pushed back into Salesforce, enhancing CRM records and facilitating better business analysis.\n- Cost Effective: By eliminating the need for third-party tools, customers enjoy a more cost-effective and streamlined process to manage their marketing efforts."
+    },
+    {
+      "title": "Customer Engagement Platforms: Buyer's Guide (Enterprise Edition)",
+      "url": "https://www.moengage.com?p=22384",
+      "content": "# Buyer\u2019s Guide To Customer Engagement Platform (Enterprise Edition)\n* icon\nUnderstand the changes in the customer psyche and the evolution of the digital purchase path.\n* icon\nEvaluating the current martech stack to understand the right time to select a customer engagement platform.\n* icon\nDifferent core capabilities a customer engagement platform should have to cater to enterprise business needs.\n* icon\nWhy brands prefer MoEngage as their modern enterprise engagement solution.\n* icon [...] \n## 6 Checkpoints to Clear Before Choosing a Successful Customer Engagement Platform\nquote\n\nIn the past, we have also used CRM and CEP. However, scalability and support have always been an issue. While we did witness some growth, we wanted to breach the highest point and grow even further. This is where we think MoEngage has helped us.\n\ncustomer\n\nMoalla Alfadil\n\nDirector of E-commerce, Alsaif Gallery\n\n## Build vs Buy - The Immortal Connundrum\n\nThe buy vs. build conundrum remains an issue whenever you plan to add to or upgrade your martech stack, which in this case is a CEP. [...] While it must be judged on a case-to-case basis, building something as complex and intricate as a CEP will definitely require time, resources, and, most importantly, money. When building an internal platform, there is always a chance of a potential surprise down the road. So, it\u2019s important to look beyond the surface, or explicit, cost and consider a few implicit costs that could be encountered during or after the building phase."
+    },
+    {
+      "title": "Microsoft Dynamics 365 | MoEngage",
+      "url": "https://www.moengage.com/app-marketplace/microsoft-dynamics-365",
+      "content": "# Microsoft Dynamics 365\n* Built by MoEngage\nMicrosoft Dynamics 365 Sales is an enterprise CRM solution that manages customer relationships through contacts, leads, opportunities, and activities.\n\nVisit website\n\nOverview\n\nWith this integration, you can: [...] \n* Synchronize contacts, leads, and opportunities from D365 Sales to MoEngage\n* Import sales activities like calls, meetings, and tasks as behavioral events\n* Capture custom attributes and relationships for comprehensive customer profiling\n* Trigger contextual campaigns based on sales interactions and opportunity lifecycle events\nAdditional Information\n* Built by: [...] \n## Can't find what you need? Build your custom integration now!\n### Learn\n* Customer Stories\n* Blog\n* Reports\n* Knowledge Base\n* See all Resources \u2192\n### Role\n* For Marketers\n* For Product Owners\n* For Developers\n### Connect\n* #GROWTH Events\n* #GROWTH Academy\n* #GROWTH Videos\n### Support\n* Help Center\n* Product Demos\n* Developer Hub\nAbout MoEngage\n\nMoEngage is an insights-led platform trusted by 1,350+ global bra"
+    }
+  ],
+  "classification": {
+    "account_type": "ISV",
+    "fit_strength": "strong",
+    "platforms": [
+      "Salesforce",
+      "D365"
+    ],
+    "pain_point": "Slow, manual implementation of Salesforce/D365 integrations\u2014enterprise brands fear losing a year when migrating to MoEngage, and mapping data, campaigns, and workflows still relies on dedicated migration managers and certified agency partners rather than automated configuration.",
+    "decision_maker_title": "VP of Professional Services",
+    "recent_signal": "January 2026 release notes show MoEngage launching new native Microsoft Dynamics 365 Sales and Customer Service integrations, expanding its D365 footprint."
+  },
+  "email": "Hi,\n\nThe January 2026 native D365 Sales and Customer Service integrations expand MoEngage's footprint, but each new platform adds implementation work. MoEngage still maps data, campaigns, and workflows through dedicated migration managers and certified agency partners rather than automated configuration.\n\nLab0's AI agents handle discovery, planning, configuration, testing, and change requests for Salesforce, D365, NetSuite, ServiceNow, and Workday, cutting implementation time from months to days.\n\nWorth a 10-minute look at how agents could absorb some of that setup as you scale the D365 integration?",
+  "quality": {
+    "specificity_score": 9,
+    "relevance_score": 9,
+    "tone_score": 8,
+    "generic_phrases_flagged": [
+      "expand MoEngage's footprint",
+      "each new platform adds implementation work",
+      "cutting implementation time from months to days",
+      "Worth a 10-minute look"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "The email is already relevant and personalised. Consider swapping the generic 'months to days' claim for a MoEngage-specific implementation outcome, and name a specific agent capability (e.g., discovery or configuration) in the CTA instead of 'agents' generally.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 2,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

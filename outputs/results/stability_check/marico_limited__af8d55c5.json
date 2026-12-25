@@ -1,0 +1,66 @@
+{
+  "company": "Marico Limited",
+  "descriptor": "Indian multinational FMCG company headquartered in Mumbai, known for consumer brands such as Parachute and Saffola.",
+  "timestamp": "2026-12-24T08:31:29.167070+00:00",
+  "search_results": [
+    {
+      "title": "Marico Limited",
+      "url": "https://tavily.com/knowledge/company/cnfW0E7zrCPo",
+      "content": "# Marico Limited\nWebsite: www.marico.com\nIndustry: Manufacturing\nHeadquarters: Mumbai, India\nLinkedIn: www.linkedin.com/company/maricolimited \u00b7 988,387 followers\n\nDescription: Marico (BSE: 531642, NSE: \"MARICO\") is one of India's leading consumer goods companies operating in the global beauty and wellness categories. In FY 2024-25, Marico recorded a turnover of USD 1.3 billion through its products sold in India and chosen markets in Asia and Africa. [...] Marico touches the lives of 1 out of every 3 Indians, through its portfolio of brands such as Parachute, Saffola, Hair & Care, Parachute Advansed, Nihar Naturals, Mediker, Pure Sense, Coco Soul, Revive, Set Wet, Livon, Beardo, Just Herbs, True Elements and Plix."
+    },
+    {
+      "title": "Marico - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Marico_Limited",
+      "content": "# Marico\nMarico Limited)\n\nMarico\n\nTypePublic\n\nIndustryConsumer goods\n\nFounded2 April 1990\n\nFounderHarsh Mariwala\n\nHeadquartersSantacruz, Mumbai, Maharashtra, India\n\nArea served\n\nWorldwide\n\nKey peopleHarsh Mariwala\n\n(Chairman)\n\n[\\[1\\]](#cite_note-1)\n\nSaugata Gupta\n\n(MD & CEO)\n\n[\\[2\\]](#cite_note-2)\n\nProducts\n\nBrandsSaffolaNiharLivonSet Wet\n\nParachute\n\nRevenueIncrease \u20b910,831 crore (US$1.2 billion) (2025)\n\nIncrease \u20b92,139 crore (US$230 million) (2025) [...] Marico Limited is an Indian multinational consumer goods company,[\\[5\\]](#cite_note-5) headquartered in Mumbai. Marico is present in over 25 countries across Asia and Africa. It owns brands in categories of hair care, skin care, edible oils, health foods, male grooming, and fabric care.[\\[6\\]](#cite_note-:1-6)[\\[7\\]](#cite_note-7)"
+    },
+    {
+      "title": "Marico company profile: firmographics, business model, customers, competitors | akta.pro",
+      "url": "https://akta.pro/company-profiles/0004oze/marico",
+      "content": "# Marico\nMarico Limited is a publicly listed Indian FMCG company that manufactures and markets branded beauty, wellness, hair care, and food products through 20+ brands including Parachute, Saffola, and acquired digital-first labels, serving mass and premium consumers across India and 25 countries in Asia and Africa.\n- Company typePublic\n- Founded1988\n- HeadquartersMumbai, India\n- Headcount5,001\u201310,000\n- GTM typeB2C\n- OfferingHardware or Manufacturing [...] \n## Marico firmographics\nFounded year\n\n1988\n\nOperating status\n\nOperating\n\nHeadcount range\n\n5,001\u201310,000 employees\n\nShort description\n\nMarico Limited is a publicly listed Indian FMCG company that manufactures and markets branded beauty, wellness, hair care, and food products through 20+ brands including Parachute, Saffola, and acquired digital-first labels, serving mass and premium consumers across India and 25 countries in Asia and Africa.\n\nOwnership category\n\nakta.pro rank\n\n## Marico industry classification\n\nIndustry [...] \n## Frequently asked questions about Marico\n### What does Marico do?\nMarico manufactures and sells branded packaged consumer goods across beauty and wellness categories including coconut oils (Parachute franchise, ~32% of revenue), refined edible oils (Saffola), value-added hair oils (Parachute Advansed, Nihar), premium personal care (Livon, Set Wet, Beardo, Just Herbs), and foods (Saffola Foods, True Elements, Cosmix, 4700BC)."
+    },
+    {
+      "title": "Marico's Supply Chain Transformation with SAP and SCM | Devansh Gandhi posted on the topic | LinkedIn",
+      "url": "https://www.linkedin.com/posts/devansh-gandhi-748903235_marico-limited-detailed-case-study-activity-7371633299426889730-Flz2",
+      "content": "# Marico's Supply Chain Transformation with SAP and SCM\nRecently worked on an in depth case study of Marico Limited Ltd. that showcased how a leading FMCG company transformed its supply chain and warehouse management systems to overcome critical challenges. Marico was facing low demand forecast accuracy (70%), 30% distributor stock-outs, and rising excess inventory that hurt both cash flow and brand image. Their supply chain relied heavily on manual processes and Excel, with poor visibility across operations and the marketplace. [...] To break the cycle, Marico adopted a Big-Bang ERP & SCM approach, implementing SAP R/3 and mySAP APO simultaneously across factories, warehouses, distributors, and contract manufacturers. With cross-functional collaboration, vendor integration, and strong project governance, the company managed one of India\u2019s earliest and most ambitious ERP rollouts. - Challenges faced: > Forecast accuracy at just 70% 30% distributor stock-outs \u2192 significant lost sales > Excess inventory at distributor level: [...] \u20b94.3 Cr > Manual systems & Excel-based > planning leading to delays and errors - Solutions implemented: > Big-Bang ERP rollout: SAP R/3 + mySAP APO (Demand Forecasting, SNP, BI) > Full integration across 6 factories, 32 warehouses, and 15 contract manufacturers > Cross-functional team of 18 managers + 12 consultants + 4 SAP experts > 700 person-days of training for 60 power users - Results achieved (within 2 years): > 64% reduction in supply chain costs (\u20b91.35 Cr \u2192 \u20b948L) >"
+    },
+    {
+      "title": "ERP Implementation Case Study: Marico | PDF | Enterprise Resource Planning | Inventory",
+      "url": "https://www.scribd.com/document/975073721/Rakesh-Sir-Jaymeen",
+      "content": "The document presents a case study on the ERP implementation at Marico Ltd., a leading Indian FMCG company, highlighting the need for integration of fragmented systems and improved operational efficiency. The ERP system, implemented in phases starting in 2001, has transformed Marico's business processes, enabling real-time data access and better decision-making. Ultimately, the ERP initiative has positioned Marico for sustainable growth and digital transformation in a competitive market."
+    }
+  ],
+  "classification": {
+    "account_type": "Enterprise End-User",
+    "fit_strength": "strong",
+    "platforms": [
+      "SAP"
+    ],
+    "pain_point": "Manual config: reliance on manual systems and Excel-based planning caused delays and errors during the big-bang SAP R/3 and mySAP APO rollout, with 70% forecast accuracy and 30% distributor stock-outs.",
+    "decision_maker_title": "Chief Information Officer (CIO)",
+    "recent_signal": "FY 2024-25 turnover of USD 1.3 billion and a recent LinkedIn case study on Marico's supply chain transformation with SAP and SCM."
+  },
+  "email": "Saw your LinkedIn case study on Marico's supply chain transformation with SAP and SCM. The rollout documented real challenges: manual systems, Excel-based planning, 70% forecast accuracy, and 30% distributor stock-outs during the SAP R/3 and mySAP APO implementation.\n\nLab0 builds AI agents that handle discovery, planning, configuration, testing, and change requests for SAP, Salesforce, NetSuite, D365, ServiceNow, and Workday, cutting implementation time from months to days.\n\nGiven your network of six factories, 32 warehouses, and 15 contract manufacturers, worth a quick note if you're evaluating any SAP changes?",
+  "quality": {
+    "specificity_score": 9,
+    "relevance_score": 9,
+    "tone_score": 8,
+    "generic_phrases_flagged": [
+      "cutting implementation time from months to days",
+      "worth a quick note if you're evaluating any SAP changes?",
+      "The rollout documented real challenges"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Consider tying the CTA more directly to Marico's documented supply chain challenges (e.g., forecast accuracy or distributor stock-outs) rather than a general SAP change question.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 2,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

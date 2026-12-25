@@ -1,0 +1,64 @@
+{
+  "company": "Capgemini SE",
+  "descriptor": "French multinational IT services and consulting firm (headquartered in Paris) providing cloud, ERP, CRM, and digital transformation services worldwide",
+  "timestamp": "2026-12-20T17:09:32.312928+00:00",
+  "search_results": [
+    {
+      "title": "Capgemini \u2014 BrandPedia",
+      "url": "https://brand.com/brandpedia/capgemini",
+      "content": "# Capgemini\nA French multinational business and technology transformation group providing consulting, engineering, IT services, cloud, data, artificial intelligence and business operations services.\n\nLast updatedDecember 16, 2026\n\nAI crawler reads\n\n122requests\n\n7AI\n- Anthropic32\n- Perplexity32\n- Amazon23\n- Google21\n- Shape10\n- +24 [...] \nProfile\n\n56\n\nControversies\n\n20\n\nJSON \u00b7 MD\n\n0\n\nFirst read\n\nNov 4, 2026\n\nLatest read\n\nDec 18, 2026\n\nFrom this site's server log\n\n## Overview\n\nCapgemini is a French multinational provider of consulting, technology, engineering, digital transformation and business operations services. The group is headquartered in Paris and serves clients across major industries and public-sector domains worldwide. [...] Capgemini generally operates as a business-to-business partner rather than as a consumer-facing product company, helping large organizations modernize operating models, build digital platforms, migrate technology estates, and apply emerging technologies to commercial and public-service challenges. The company traces its origins to October 1, 1967, when Serge Kampf founded Sogeti in Grenoble, France. The original business focused on enterprise management and data processing."
+    },
+    {
+      "title": "Leading Digital",
+      "url": "https://tavily.com/knowledge/company/e88M60m9mguK",
+      "content": "# Leading Digital\nwww.capgemini-consulting.com\nLegal name: Capgemini SE\nAlso known as: capgemini consulting\nIndustry: IT Services and IT Consulting\nHeadquarters: Paris, \u00cele-de-France, France\nLinkedIn: www.linkedin.com/showcase/leading-digital \u00b7 1,509 followers\n\nDescription: For all the latest news & events on Leading Digital, the latest book by Capgemini Consulting, MIT Center for Digital Business & Harvard Business Review Press."
+    },
+    {
+      "title": "Top 10 Technology Transformation Consulting Firms 2026 | Company Finds",
+      "url": "https://companyfinds.com/technology-transformation-consulting-firms",
+      "content": "# #3 Best for Global Enterprise Programs / Capgemini\n## Minimum project\n## #3 Best for Global Enterprise Programs | Capgemini\n\nOn request\n\n### Hourly rate\n\nOn request\n\n### Team size\n\n10,000+ people\n\n### Location\n\nParis, France\n\nCapgemini pairs consulting with technology delivery, so strategy and build sit under one contract. Its services include consulting and digital transformation, IT and technology services, and application development, including mobile apps. It also handles cloud migration and cloud services. [...] Capgemini is strongest in large-scale enterprise digital transformation for multinational clients. Its global delivery model suits programs that span many countries and teams. Consulting combined with technology delivery keeps plans and build work aligned. Cloud migration, application development and engineering services sit under one roof. [...] It's listed on Euronext Paris and part of the CAC 40 index, with a workforce of roughly 423,400 people as of 2025. That scale suits complex, long programs where you need capacity and a stable partner. Growth through US acquisitions such as iGate and LiquidHub also deepened its reach in North America.\n\nCapgemini serves large multinational organizations, and its mix of consulting, cloud, application and engineering services applies across many sectors."
+    },
+    {
+      "title": "Capgemini Overview: Services, Culture, Careers | PDF",
+      "url": "https://www.scribd.com/document/983997878/About-Capgemini-Global-Consulting-and-IT-Services-Company-Headquartered-in-Paris-France-Operates-in-50-Countries-Focus-on-Digital-Transformation-I",
+      "content": "Capgemini is a global consulting and IT services company headquartered in Paris, operating in over 50 countries with a focus on digital transformation and innovation. Founded in 1967, it has grown into a leading multinational firm offering services in IT consulting, cloud computing, data analytics, and more, with an annual revenue of approximately \u20ac22 billion."
+    },
+    {
+      "title": "Best 20 IT Outsourcing Companies In US 2026: Names and Solutions",
+      "url": "https://aristosourcing.com/best-it-outsourcing-companies",
+      "content": "# Best IT Outsourcing Companies\n## 6. Capgemini\n6Capgemini is a French multinational IT consulting and outsourcing firm providing cloud, AI, engineering, and managed services to enterprise clients across more than 50 countries. Founded in 1967 and headquartered in Paris, France, Capgemini is one of Europe\u2019s largest IT outsourcing companies. [...] Its services cover cloud transformation, intelligent automation, software engineering, cybersecurity, and business process outsourcing. Capgemini serves automotive, aerospace, retail, energy, and financial services sectors with particular strength in European enterprise delivery."
+    }
+  ],
+  "classification": {
+    "account_type": "Systems Integrator (SI)",
+    "platforms": [
+      "SAP",
+      "Salesforce",
+      "Microsoft Dynamics 365",
+      "ServiceNow",
+      "Workday"
+    ],
+    "pain_point": "Delivery speed and margin at scale: Capgemini runs massive multi-country enterprise programs with ~423,400 consultants (2025) that still depend on manual configuration, testing, and documentation across distributed delivery teams. AI-driven implementation acceleration directly protects utilization rates and program margins. Caveat: the retrieved sources confirm its SI/implementation profile (digital transformation, application development, cloud migration) but do not explicitly name SAP/Salesforce/D365/ServiceNow/Workday partnerships - those are inferred from Capgemini's well-established role as a global SI for these platforms.",
+    "decision_maker_title": "Global Head of SAP / Enterprise Applications Practice (delivery-automation angle: Group Chief Technology Officer)",
+    "recent_signal": "Capgemini is heavily marketing AI and intelligent automation as core service lines for 2025-2026 (per its current positioning as a cloud, AI, engineering, and managed services provider), and its web properties show intense AI-agent activity (Anthropic, Perplexity, Amazon, Google crawlers between Nov and Dec 2026) - its AI-first positioning makes now a strong time to pitch AI agents that accelerate its own enterprise implementation delivery."
+  },
+  "email": "Coordinating SAP and enterprise application delivery across 50+ countries means configuration, testing and documentation still get done largely by hand across distributed teams \u2014 and that manual layer is what holds back utilization and margin on long, multi-country programs.\n\nLab0's AI agents handle discovery, planning, configuration, testing and change requests for enterprise platforms, compressing implementations from months to days.\n\nSince Capgemini is already positioning AI and intelligent automation as a core service line for 2025-2026, would a 15-minute look at the agents running a full SAP cycle \u2014 discovery through change request \u2014 be useful?",
+  "quality": {
+    "specificity_score": 7,
+    "relevance_score": 9,
+    "tone_score": 7,
+    "generic_phrases_flagged": [
+      "compressing implementations from months to days",
+      "core service line",
+      "would a 15-minute look at the agents running a full SAP cycle \u2014 discovery through change request \u2014 be useful?",
+      "enterprise application delivery"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "The email is well-targeted: the 50+ country footprint, SAP delivery focus, and reference to Capgemini's 2025-2026 AI positioning give it genuine company-specific grounding, and the utilization/margin pain point maps directly to a systems integrator's economic model. The CTA is specific and connected to their SAP practice and AI strategy, so no blocking issues. To strengthen it further: (1) soften or evidence the 'months to days' claim with one concrete proof point (e.g., a named platform or cycle time example) to boost credibility; (2) anchor the pain hypothesis in one more Capgemini-specific signal, such as a recent announcement or a named leader's public comment on GenAI-led delivery; (3) tighten the dense opening sentence so the insight lands more conversationally."
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 1,
+  "final_validation_passed": true
+}

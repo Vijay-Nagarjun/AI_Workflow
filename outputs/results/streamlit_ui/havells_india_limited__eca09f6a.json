@@ -1,0 +1,67 @@
+{
+  "company": "Havells India Limited",
+  "descriptor": "Indian electrical equipment manufacturing company headquartered in Delhi, listed on the NSE as HAVELLS.NS",
+  "timestamp": "2026-12-22T12:26:22.079585+00:00",
+  "search_results": [
+    {
+      "title": "AI tools for ERP implementation 2026: by vendor and phase | Lab0",
+      "url": "https://lab0.ai/ai-implementation-tools",
+      "content": "# AI tools for ERP implementation in 2026: what Oracle, SAP, Microsoft, ServiceNow, Salesforce and Adobe ship, by phase\n## What each vendor ships for implementation\nVendor implementation tools, checked 2 December 2026\n| Tool | Vendor | Phase it helps | Status | Announced | Source |\n|---|---|---|---|---|---|\n| Microsoft Dynamics 365 Activate: agentic help from discovery through requirements, configuration and migration | Microsoft | Discovery and design, configuration, data migration | ERP: private preview. Moves from Salesforce to Dynamics 365 CRM: generally available | Current status announced 19 Nov 2026, at Microsoft Ignite | microsoft.com Dynamics 365 [...] \n| Copilot and agents in the Dynamics 365 Implementation Portal: find guidance and keep the project profile current | Microsoft | Discovery and design | Available | Learn page dated 4 Aug 2026 | learn.microsoft.com | [...] \n| Workday Deployment Agent: helps configure, update and administer Workday | Workday | Configuration, release and updates | Available and in use by customers; autopilot features planned for early adopters in early 2027 | Sep 2025 | newsroom.workday.com, 13 Oct 2026 |"
+    },
+    {
+      "title": "Evaluating AI for NetSuite, Microsoft Dynamics & Workday | ERPNow",
+      "url": "https://www.erpnow.io/erpnow/compare/en/ai-for-netsuite-dynamics-and-workday",
+      "content": "# Evaluating AI for NetSuite, Microsoft Dynamics & Workday: An Enterprise Analyst Guide\n## Implementation timeline & TCO\n| Tool | Implementation | TCO Year 1 |\n|---|---|---|\n| ERPNow | 12-16 weeks | $150,000 - $350,000 |\n| Oracle NetSuite | 20-32 weeks | $200,000 - $500,000 |\n| Acumatica | 16-24 weeks | $100,000 - $300,000 |\n| Microsoft Dynamics 365 | 30-50 weeks | $400,000 - $800,000+ |\n| Workday | 32-52 weeks | $600,000 - $1,000,000+ |\n| SAP S/4HANA Cloud | 40-80 weeks | $1,000,000 - $3,000,000+ |"
+    },
+    {
+      "title": "OAuth 2.0 Implementation Across ERPs: Salesforce | knowledgelib.io",
+      "url": "https://knowledgelib.io/business/erp-integration/oauth2-implementation-across-erps/2026",
+      "content": "# OAuth 2.0 Implementation Across ERPs: Salesforce, SAP, Oracle, D365, NetSuite, Workday\n## System Profile\n| System | Role | OAuth 2.0 Provider | Primary Server-to-Server Flow |\n|---|---|---|---|\n| NetSuite | ERP | Built-in | Authorization Code + Refresh |\n| Dynamics 365 | ERP/CRM | Microsoft Entra ID | Client Credentials |\n| Workday | HCM/Finance | Built-in (API Clients) | Refresh Token (with ISU) | [...] \n## API Surfaces & Capabilities\n| ERP | OAuth-Protected APIs | Non-OAuth APIs (legacy) | OAuth Required Since |\n|---|---|---|---|\n| Dynamics 365 | Dataverse Web API (OData v4), custom APIs | S2S with Azure AD (same mechanism) | Always required (Azure AD since inception) |\n| Workday | REST API, SOAP (WWS via OAuth) | ISU with basic auth (still supported) | Optional; recommended since v35.0+ | [...] \n## Authentication\n### Scopes Comparison\n| ERP | Scope Model | Example Scope | Granularity |\n|---|---|---|---|\n| NetSuite | REST/SuiteAnalytics scope | `rest_webservices` | Coarse -- per API surface |\n| Dynamics 365 | Entra ID .default scope | `https://org.crm.dynamics.com/.default` | Coarse -- all permissions |\n| Workday | Domain security via ISU | Implicit from ISU permissions | Fine -- per security domain |"
+    },
+    {
+      "title": "Havells India Ltd",
+      "url": "https://tavily.com/knowledge/company/Eeb620ojp681",
+      "content": "# Havells India Ltd\nWebsite: www.havells.com\nLegal name: Havells India Ltd.\nAlso known as: havells\nIndustry: Appliances, Electrical, and Electronics Manufacturing\nHeadquarters: Noida, UP, India\nLinkedIn: www.linkedin.com/company/havells-india-ltd \u00b7 980,619 followers\n\nDescription: Havells India Limited is a leading FMEG company with a strong global presence, manufacturing a wide range of electrical products for residential, commercial, and industrial use. [...] \n## Technology\n- Tech stack (50 of 267, most recently seen): a2z, adobe acrobat, adobe illustrator, appium, asp, automation anywhere, bash, catia, core hr, cortex, delmia, fico, fos, harness, humanity, iam, influential, kubernetes, lcn, linux, martech, matlab, microservices, microsoft azure, microsoft office, mysql, nis, ortems, pdi, playwright, power bi, q4, redis, sap abap, sap erp, sap hana, sap plm, sap rise, sap training, siemens, siemens nx, sis, sql, tableau, tata communications, tds, vim, vistar, "
+    },
+    {
+      "title": "Enterprise data migration paths, automated by AI | Settle",
+      "url": "https://www.settledata.com/migrate",
+      "content": "# Enterprise data migration paths\n## Migrate to NetSuite\n\u2192 NetSuite\n\nERPSage Intacct\n\n\u2192 NetSuite\n\nERPSalesforce\n\n\u2192 NetSuite\n\nCRMMicrosoft Dynamics 365\n\n\u2192 NetSuite\n\nERPMicrosoft Dynamics GP\n\n\u2192 NetSuite\n\nERPShopify\n\n\u2192 NetSuite\n\nPlatformLegacy Database\n\n\u2192 NetSuite\n\nDatabaseJD Edwards\n\n\u2192 NetSuite\n\nERPSage 100\n\n\u2192 NetSuite\n\nERPMagento\n\n\u2192 NetSuite\n\nPlatformHubSpot\n\n\u2192 NetSuite\n\nCRMNetSuite\n\n\u2192 NetSuite\n\nERP\n\n## Migrate to Workday\n\nSAP ECC HR\n\n\u2192 Workday\n\nERPOracle EBS HR\n\n\u2192 Workday\n\nERPMicrosoft Dynamics 365 HR\n\n\u2192 Workday\n\nERPPeopleSoft\n\n\u2192 Workday"
+    }
+  ],
+  "classification": {
+    "account_type": "Enterprise End-User",
+    "fit_strength": "strong",
+    "platforms": [
+      "SAP"
+    ],
+    "pain_point": "SAP ERP and HANA implementation complexity, including RISE migration and manual configuration across ABAP and PLM modules.",
+    "decision_maker_title": "Chief Information Officer (CIO)",
+    "recent_signal": "No specific recent hiring, expansion or news signal found in sources; tech stack shows active SAP ERP, HANA, RISE, ABAP and PLM usage."
+  },
+  "email": "Havells builds electrical products for residential, commercial and industrial use, and your stack runs SAP ERP, HANA, RISE, ABAP and PLM.\n\nManual configuration across ABAP and PLM during a RISE migration can stretch implementation for months.\n\nLab0\u2019s AI agents handle discovery, planning, configuration, testing and change requests for SAP, cutting that timeline to days.\n\nWorth a short call on your SAP HANA and ABAP/PLM work?\n\nHappy to discuss your SAP RISE roadmap whenever useful.",
+  "quality": {
+    "specificity_score": 9,
+    "relevance_score": 9,
+    "tone_score": 8,
+    "generic_phrases_flagged": [
+      "Worth a short call on your SAP HANA and ABAP/PLM work?",
+      "Happy to discuss your SAP RISE roadmap whenever useful.",
+      "cutting that timeline to days",
+      "Manual configuration across ABAP and PLM during a RISE migration can stretch implementation for months."
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Replace the generic closing line with a CTA tied to a specific SAP implementation detail, such as ABAP configuration or PLM migration, so the entire email stays tightly connected to the account intelligence.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 1,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

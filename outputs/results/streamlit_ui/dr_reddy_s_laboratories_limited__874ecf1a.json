@@ -1,0 +1,66 @@
+{
+  "company": "Dr. Reddy's Laboratories Limited",
+  "descriptor": "Indian multinational pharmaceutical company headquartered in Hyderabad, India, that manufactures generic medicines, active pharmaceutical ingredients, and proprietary products.",
+  "timestamp": "2026-12-22T12:01:10.505562+00:00",
+  "search_results": [
+    {
+      "title": "Dr. Reddy's Laboratories \u2014 Pharmaceuticals & Life Sciences, Hyderabad, Telangana | LightSource",
+      "url": "https://lightsource.ai/m/suppliers/dr-reddy-s-laboratories",
+      "content": "It produces generic formulations, active pharmaceutical ingredients, and specialty medicines across oncology, cardiology, and other therapeutic areas, serving over half a billion patients in 66 countries. In September 2025, the company acquired Stugeron, an anti-vertigo brand, from Johnson & Johnson.\n\n## Dr. Reddy's Laboratories at a glance\n\nRevenue\n\n$1-5B\n\nEst. band\n\nEmployees\n\n10,000-50,000\n\nFounded\n\n1984\n\nHeadquarters\n\nHyderabad, Telangana\n\nUS import records\n\n5,332 [...] \n# What Dr. Reddy's Laboratories makes\nThe company manufactures over 190 medications, 60 active pharmaceutical ingredients including highly potent APIs, and develops oncology biosimilar therapies. [...] \n# Frequently asked questions\n## What does Dr. Reddy's Laboratories do?\nDr. Reddy's Laboratories is an Indian multinational pharmaceutical manufacturer headquartered in Hyderabad, founded in 1984. The company employs 10,000\u201350,000 people and generates $1\u20135 billion in annual revenue. It produces generic formulations, active pharmaceutical ingredients, and specialty medicines across oncology, cardiology, and other therapeutic areas, serving over half a billion patients in 66 countries."
+    },
+    {
+      "title": "Dr. Reddy's Laboratories",
+      "url": "https://tavily.com/knowledge/company/izon31ZlCc8q",
+      "content": "# Dr. Reddy's Laboratories\nWebsite: www.drreddys.com\nAlso known as: dr. reddy's, dr.reddy's laboratories ltd.\nIndustry: Pharmaceutical Manufacturing\nHeadquarters: Hyderabad, TS, India\nLinkedIn: www.linkedin.com/company/dr--reddys-laboratories \u00b7 2,050,776 followers [...] Description: Established in 1984, we are a global pharmaceutical company headquartered in Hyderabad, India. Driven by our purpose of \u2018Good Health Can\u2019t Wait\u2019, we work to provide access to affordable and innovative medicines. We offer a portfolio of products and services including APIs, generics, branded generics, biosimilars and OTC. Our major markets include USA, India, Russia & CIS countries, China, Brazil and Europe. [...] \n## Products and services\n- Business areas: Pharmaceutical Manufacturing, Generic Medicines, Active Pharmaceutical Ingredients, Innovative Medicines, Biosimilars, Consumer Health\n- Products: Active Pharmaceutical Ingredients, Generic Medicines, Branded Generic Medicines, Biosimilar Medicines, Over-The-Counter Medicines, Innovative Therapeutics, Digital Therapeutics"
+    },
+    {
+      "title": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_dr-reddys54_933525.pdf",
+      "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/sap_dr-reddys54_933525.pdf",
+      "content": "INTERNAL \u2013 SAP Only (delete if public) Dr. Reddy\u2019s Laboratories Limited Hyderabad, India drreddys.com Industry Life sciences Employees >27,000 Revenue Rs 279 billion (US$3.3 billion) Products and services Active pharmaceutical ingredients, generics, branded generics, biosimilars, and over-the-counter pharmaceutical products Featured solution SAP Cloud ALM \u201cWith the SAP Cloud ALM solution, Dr. Reddy\u2019s efficiently monitors its diverse hybrid landscape, including various cloud services."
+    },
+    {
+      "title": "Dr. Reddy's Share Price Highlights: Economic Times Runs Live Stock Tracker for December 1, 2026",
+      "url": "https://pro.edgex.exchange/en-US/news/article/dr-reddys-share-price-live-updates-dec-1-2026",
+      "content": "# Dr. Reddy's Share Price Highlights: Economic Times Runs Live Stock Tracker for December 1, 2026\n## About Dr. Reddy's Laboratories\nDr. Reddy's Laboratories is an Indian multinational pharmaceutical company headquartered in Hyderabad, Telangana. Founded in 1984 by Dr. Kallam Anji Reddy, the company develops and manufactures generic formulations, active pharmaceutical ingredients (APIs), biosimilars, and over-the-counter consumer health products. Its products are sold in major markets including India, the United States, Russia, and Europe."
+    },
+    {
+      "title": "Top 10 Pharma Companies In India",
+      "url": "https://www.activenoon.com/top-10-pharma-companies-in-india-220424",
+      "content": "# Top 10 Pharma Companies In India\n## 3. Dr. Reddy\u2019s Laboratories\nDr. Kallam Anji Reddy founded Dr. Reddy\u2019s Pharmaceutical Company in 1984. This company manufactures generic medicines, active pharmaceutical ingredients for the manufacturers of biotechnology goods, and more in India as well as other countries. Kallam Anji Reddy founded the company, which is based in Hyderabad. It manufactures a wide range of products in India and other countries."
+    }
+  ],
+  "classification": {
+    "account_type": "Enterprise End-User",
+    "fit_strength": "strong",
+    "platforms": [
+      "SAP"
+    ],
+    "pain_point": "Speed: implementing and monitoring changes across a diverse hybrid SAP landscape spanning multiple cloud services.",
+    "decision_maker_title": "Head of Enterprise Applications (SAP ERP)",
+    "recent_signal": "Acquired the Stugeron anti-vertigo brand from Johnson & Johnson in September 2025."
+  },
+  "email": "Dr. Reddy\u2019s uses SAP Cloud ALM to monitor a diverse hybrid landscape spanning multiple cloud services. Speeding up implementation and change requests across that environment is a recurring challenge.\n\nLab0\u2019s AI agents handle discovery, planning, configuration, testing, and change requests for SAP implementations, cutting timelines from months to days.\n\nWorth a brief look at how they could support change requests across your SAP Cloud ALM environment?",
+  "quality": {
+    "specificity_score": 8,
+    "relevance_score": 8,
+    "tone_score": 8,
+    "generic_phrases_flagged": [
+      "recurring challenge",
+      "diverse hybrid landscape",
+      "Worth a brief look at how they could support"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Reference a specific SAP module or recent change-request scenario to deepen relevance, and frame the CTA as an invitation to discuss a concrete use case rather than a general 'look'.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 2,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

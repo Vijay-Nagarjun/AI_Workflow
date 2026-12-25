@@ -1,0 +1,69 @@
+{
+  "company": "Druva, Inc.",
+  "descriptor": "Sunnyvale, California-based provider of cloud-native data protection, backup, and ransomware recovery SaaS (Data Resiliency Cloud).",
+  "timestamp": "2026-12-22T15:49:47.154995+00:00",
+  "search_results": [
+    {
+      "title": "Druva",
+      "url": "https://tavily.com/knowledge/company/R2nHH4FJ8i0X",
+      "content": "# Druva\nWebsite: www.druva.com\nLegal name: Druva Inc.\nIndustry: Computer and Network Security\nHeadquarters: Sunnyvale, California, United States\nLinkedIn: www.linkedin.com/company/druva \u00b7 149,831 followers\n\nDescription: Druva provides the Resilience Cloud, a fully managed, cloud-native SaaS platform delivering AI-powered data security, immutable and air-gapped backups, and fast ransomware recovery across Microsoft 365, Salesforce, AWS, Azure, endpoints, and identity systems. [...] \n## Products and services\n- Business areas: Data Backup and Recovery, Data Security, Cyber Resilience, Identity Resilience, Cloud Data Protection\n- Products: Cloud-Native Backup Platform, Immutable Backups, Air-Gapped Backups, Ransomware Recovery Software, Data Security Platform, Identity Resilience Software, eDiscovery and Compliance Software, Managed Disaster Recovery Services"
+    },
+    {
+      "title": "SaaS Apps Backup and Recovery | Druva",
+      "url": "https://druva.com/products/saas-backup",
+      "content": "# The #1 SaaS Apps Data Security Platform\n## Stop data loss from insider attacks and accidental deletion\n### Defend your data from ransomware\nWhen ransomware strikes, backups are your last line of defense. Druva\u2019s curated snapshots enable fast restoration of the last clean files for confident recovery.\n\nReduce total data protection costs\n\n### Protect data across all your SaaS apps\n\nWhether you use Microsoft 365, Entra ID, Google Workspace, Dynamics 365, or Salesforce, Druva simplifies SaaS data management, eliminating complexity.\n\nCloud-native data protection for the all-cloud world"
+    },
+    {
+      "title": "Druva Reviews 2026: Pricing, Pros, Cons & Alternatives | CloudSecureTech",
+      "url": "https://www.cloudsecuretech.com/vendors/druva",
+      "content": "# Acronis\nDruva is headquartered in Sunnyvale, California. Its homepage cites recognition as a Leader in the 2026 Gartner Magic Quadrant (vendor claim).\n\nSaaS platform for backup, recovery and data resilience across workloads.\n\nBacks up SaaS apps, endpoints, cloud and data center workloads.\n\nHelps detect and recover from ransomware and other attacks.\n\nProtects and restores identity systems such as Entra ID, Active Directory and Okta.\n\nSupports legal hold, search and compliance on backed-up data."
+    },
+    {
+      "title": "Contact us | Data Resiliency Guarantee",
+      "url": "https://www.druva.com/resiliency-guarantee/contact-us",
+      "content": "        *   Public Cloud Backup\n        *   Hybrid Cloud Backup\n        *   End User Protection\n    *   Cyber Response & Recovery\nImage 8 Cyber Response & Recovery\nBounce back from cyber attacks with data that is always safe and ready.\n        *   Accelerated Ransomware Recovery\n        *   Security Posture & Observability\n        *   Managed Data Detection & Response\n    *   eDiscovery & Compliance\nImage 9 eDiscovery & Compliance\nSecure, protect, and streamline data governance. [...] \n            *   VMware\n            *   Hyper-V\n            *   Nutanix\n        *   Enterprise Workloads \n            *   SAP HANA\n            *   Oracle\n            *   NAS/files\n    *   Take a Tour \n*   Customers\n    *   Explore All Customer Stories\nSee how leading enterprises use Druva\u2019s cloud-native SaaS platform for data security, ransomware recovery, & cyber resilience with real customer success stories.\n    *   Image 11Ransomware recovery ready"
+    },
+    {
+      "title": "Druva | KuppingerCole Analysts",
+      "url": "https://www.kuppingercole.com/vendors/druva",
+      "content": "# About\nDruva is a privately held provider of SaaS-based data resiliency, protection, and backup for hybrid, cloud, and SaaS workloads. Founded in 2008, based in Sunnyvale, CA, Druva\u2019s Data Resiliency Cloud\u2014delivered from AWS\u2014enables centralized protection for VMs, endpoints, AWS services, databases, Microsoft 365, Google Workspace, Salesforce, and more. Its architecture ensures immutable, 'air-gapped' backups, anomaly/malware detection, and easy disaster recovery orchestration."
+    }
+  ],
+  "classification": {
+    "account_type": "ISV",
+    "fit_strength": "strong",
+    "platforms": [
+      "SAP",
+      "Salesforce",
+      "D365"
+    ],
+    "pain_point": "Manual configuration and per-platform setup complexity across the many enterprise SaaS platforms Druva protects (SAP HANA, Salesforce, Dynamics 365, Microsoft 365, Google Workspace).",
+    "decision_maker_title": "VP of Product & Integrations",
+    "recent_signal": "Vendor-claimed recognition as a Leader in the 2026 Gartner Magic Quadrant, signaling expanded enterprise momentum."
+  },
+  "email": "Druva\u2019s Resilience Cloud protects SAP HANA, Salesforce, Dynamics 365, Microsoft 365, and Google Workspace. Keeping configuration consistent across those platforms is likely a heavy manual lift for your integrations team.\n\nLab0\u2019s AI agents handle discovery, planning, configuration, testing, and change requests for enterprise SaaS implementations, cutting timelines from months to days.\n\nWorth a brief look at applying that to your Salesforce, Dynamics 365, and SAP HANA setup?",
+  "quality": {
+    "specificity_score": 8,
+    "relevance_score": 8,
+    "tone_score": 8,
+    "generic_phrases_flagged": [
+      "cutting timelines from months to days",
+      "heavy manual lift",
+      "Worth a brief look at",
+      "Keeping configuration consistent across those platforms"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Replace the generic 'months to days' timeline claim with a platform-specific outcome, and tie the CTA to one named integration rather than restating the full stack.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 2,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

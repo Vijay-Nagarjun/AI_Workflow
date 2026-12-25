@@ -1,0 +1,62 @@
+{
+  "company": "LTM Limited (formerly LTIMindtree, part of the Larsen & Toubro group)",
+  "descriptor": "India-based global IT services and consulting firm offering enterprise application implementation (SAP, Oracle, Salesforce), cloud migration, data/AI, product engineering, and managed services to BFSI, manufacturing, retail, and healthcare clients",
+  "timestamp": "2026-12-20T16:52:54.721554+00:00",
+  "search_results": [
+    {
+      "title": "LTM Limited: Company Overview, History and Careers Guide",
+      "url": "https://www.boardinfinity.com/blog/ltm-limited-careers-interview-guide",
+      "content": "# LTM Limited: Company Overview, History, Mission and Services\nLTM Limited is the Larsen & Toubro group's IT services and consulting company, the business formerly known as LTIMindtree. It builds, runs and modernises technology for large enterprises. That work spans enterprise software rollouts, cloud migration, data and AI programmes, product engineering and long-term application support. Its clients come from banking, insurance, manufacturing, retail, travel, media and healthcare. [...] \n## 3. Products and Services\nThat makes it relevant for software engineering, enterprise application consulting, cloud and infrastructure, data science, testing, cybersecurity and delivery management roles. Details of current offerings are on the company's official website.\n- Enterprise Applications covers implementation, upgrade and support of large business platforms. Examples include migrating a manufacturer to SAP S/4HANA, rolling out Oracle ERP for a finance function, or configuring Salesforce for a bank's sales teams. [...] \n## 4. Key Competitors of LTM Limited\nLTM Limited competes in global enterprise IT services. It sells application development, cloud migration, data and AI, and managed services to large corporations, mainly in North America and Europe, using an India-centric delivery model."
+    },
+    {
+      "title": "LTM: PeMa placements and profile | AIM Research",
+      "url": "https://aimresearch.co/companies/ltm",
+      "content": "# Brief the analyst who covers you\nProfile\n\nLTM, formerly LTIMindtree, is an Indian multinational IT services and consulting company within the Larsen & Toubro Group.\n\nIt was formed in 2022 through the merger of Larsen & Toubro Infotech (LTI) and Mindtree, and later rebranded as LTM. The company provides application development and maintenance, cloud and infrastructure services, data engineering, analytics and AI, enterprise platforms such as SAP and Salesforce, cybersecurity, and digital transformation consulting."
+    },
+    {
+      "title": "ltm software company",
+      "url": "https://www.instagram.com/popular/ltm-software-company",
+      "content": "# ltm software company\nLTM \u2014 a Larsen & Toubro company \u2014 is an AI-centric global technology services firm based in Mumbai. Formerly LTIMindtree Limited, it rebranded to LTM in March 2026 and provides consulting, cloud, cybersecurity and data services across banking, manufacturing and healthcare \u00b9 \u00b2.\\n\\nThe company operates through iRun, iTransform and Business AI on its BlueVerse platform, and has over 87,000 employees across 40 countries."
+    },
+    {
+      "title": "LTIMindtree: Founded 1996, ~$4.9B Revenue (FY2026)",
+      "url": "https://corpdigest.com/company/ltimindtree",
+      "content": "# What Does LTM Do?\n- Application services: developing and maintaining business software, including SAP and Oracle ERP.\n- Cloud and infrastructure: migrating workloads to Microsoft Azure, AWS and Google Cloud, then managing them.\n- Data and AI: data platforms, analytics and generative AI, supported by its Canvas.ai and Fosfor platforms.\n- Digital engineering and cybersecurity: product engineering, IoT and security services."
+    },
+    {
+      "title": "LTIMindtree | Enterprise IT & Cloud Services",
+      "url": "https://www.aero-nextgen.com/vendors/ltimindtree",
+      "content": "LTM Limited, formerly LTIMindtree, is a global IT services and digital transformation firm headquartered in Mumbai, India and part of the Larsen.\n\nClaim this listing to edit information about your business.\n\nIt was formed by the 2022 merger of Larsen & Toubro Infotech and Mindtree, and rebranded to LTM in February 2026.\n\nLTM Limited, formerly LTIMindtree, is a global IT services and digital transformation firm headquartered in Mumbai, India and part of the Larsen and Toubro group. [...] It was formed by the 2022 merger of Larsen & Toubro Infotech and Mindtree, and rebranded to LTM in February 2026. Its work spans systems integration, cloud, application services, data and AI, and cybersecurity across eleven industries including Manufacturing and Travel, Transport and Hospitality. In aerospace it has a stated ten year services relationship with Airbus, covering IT operations, smart manufacturing and support around the Airbus Skywise ecosystem."
+    }
+  ],
+  "classification": {
+    "account_type": "Systems Integrator (SI)",
+    "platforms": [
+      "SAP",
+      "Salesforce",
+      "Oracle ERP"
+    ],
+    "pain_point": "As a ~$4.9B global SI with 87,000+ employees running large-scale enterprise platform rollouts (SAP S/4HANA migrations, Oracle ERP deployments, Salesforce configurations), LTM's delivery is consultant-heavy with heavy manual configuration, testing and documentation across hundreds of parallel client programs. Their biggest pain is implementation speed and delivery capacity \u2014 compressing timelines and margins on enterprise application programs, which is why they are actively pushing AI-centric delivery models (BlueVerse, Canvas.ai) to industrialize rollout velocity.",
+    "decision_maker_title": "Global Head / President of Enterprise Applications Practice (SAP & Salesforce), or Chief Delivery Officer",
+    "recent_signal": "LTM completed a major rebrand from LTIMindtree to LTM in early 2026 and launched its new AI-centric operating model (iRun, iTransform, Business AI) on the BlueVerse platform \u2014 a clear signal that AI-driven delivery acceleration is a board-level priority, making this an ideal moment to pitch AI agents that speed up SAP/Salesforce implementation cycles."
+  },
+  "email": "Hi {first_name},\n\nCongrats on the rebrand to LTM \u2014 putting iRun, iTransform and Business AI on BlueVerse makes AI-driven delivery the operating model, not a side bet.\n\nIt lands heaviest on Enterprise Applications: hundreds of client programs in parallel \u2014 S/4HANA migrations, Oracle ERP rollouts, Salesforce configurations \u2014 where manual configuration, testing and documentation set the pace and the margin on each one.\n\nLab0 builds AI agents that take discovery, planning, configuration, testing and change requests off consultants' hands on SAP and Salesforce implementations \u2014 compressing rollout cycles from months to days.\n\nHappy to run a 20-minute demo where an agent works a live S/4HANA discovery-to-test cycle. If the economics don't beat consultant hours, I'll say so.",
+  "quality": {
+    "specificity_score": 9,
+    "relevance_score": 9,
+    "tone_score": 8,
+    "generic_phrases_flagged": [
+      "compressing rollout cycles from months to days",
+      "Happy to run a 20-minute demo",
+      "Congrats on the rebrand to LTM",
+      "It lands heaviest on"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Strong email overall. The opener cites the rebrand and named products (iRun, iTransform, Business AI, BlueVerse), and the CTA ties to a live S/4HANA discovery-to-test cycle with a credible economics hook. Minor refinements: 'compressing rollout cycles from months to days' is a familiar marketing trope that could be replaced with a concrete metric, and 'Happy to run a 20-minute demo' is an ordinary transition that could be sharpened. Keep the strong closing credibility signal about economics versus consultant hours."
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 1,
+  "final_validation_passed": true
+}

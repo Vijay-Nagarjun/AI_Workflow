@@ -1,0 +1,70 @@
+{
+  "company": "Icertis, Inc.",
+  "descriptor": "Enterprise contract lifecycle management (CLM) software platform provider.",
+  "timestamp": "2026-12-22T15:32:48.689908+00:00",
+  "search_results": [
+    {
+      "title": "Icertis Review (2026): Pricing, Integrations & Alternatives | ERP Research",
+      "url": "https://www.erpresearch.com/erp-add-ons/clm/icertis",
+      "content": "# Icertis\nby Icertis \u00b7 Contract Lifecycle Management\n\nAI-native contract lifecycle management platform for enterprise contract intelligence.\n\nUpdated August 2026 \u00b7 By the ERP Research Editorial Team \u00b7 Independent and vendor-neutral.\n\nWorks with\n\nSAPMicrosoft DynamicsSalesforceCoupaWorkday\n\nDeployment\n\nCloud\n\nCompany size\n\nEnterprise\n\nPricing\n\nAnnual subscription, quote-based by contract volume and modules\n\nFounded\n\n2009\n\nHeadquarters\n\nBellevue, Washington, United States [...] \n## Overview\nIcertis is deeply positioned around ERP and procurement ecosystem integration rather than standing alone: SAP has taken a financial investment stake in Icertis and the two companies jointly ship \"SAP Ariba Contract Intelligence by Icertis\" as an SAP Solution Extension, and Icertis also ships packaged integrations for SAP S/4HANA, SAP Fieldglass, SAP CPQ, Microsoft Dynamics 365 Supply Chain Management, Salesforce, Coupa, and Workday. [...] \n## Icertis \u2014 frequently asked questions\n### Does Icertis integrate with an ERP beyond SAP?\nYes. Icertis also ships prebuilt integrations for Microsoft Dynamics 365 Supply Chain Management, Workday, and Coupa Business Spend Management, alongside a native app for Salesforce.\n\n### How much does Icertis cost?\n\nIcertis does not publish pricing. It uses a quote-based model driven by user count, contract volume, AI modules and integrations selected, and is generally positioned for large enterprises rather than small businesses."
+    },
+    {
+      "title": "8 Best CLMs for Enterprises in 2026 (In-Depth Review)",
+      "url": "https://www.lexagle.com/blog-en-sg/best-enterprise-contract-management-systems",
+      "content": "# 2. Icertis\n## Software Highlights\n- Extensive Enterprise Integrations. Icertis provides built-in adapters for ERP systems, such as SAP S/4HANA, Microsoft Dynamics 365 Finance & Operations, and Workday Financial Management; as well as CRMs like Salesforce CRM, Salesforce CPQ, and Microsoft Dynamics 365 Sales. It also provides built-in adapters for Microsoft Teams, Microsoft 365, Outlook, and SAP Ariba for collaboration, productivity, and procurement workflows."
+    },
+    {
+      "title": "Icertis vs Ironclad (2026) \u2014 Contract Lifecycle Management Comparison | ERP Research",
+      "url": "https://www.erpresearch.com/erp-add-ons/clm/icertis-vs-ironclad",
+      "content": "# Icertis vs Ironclad\n|  | Icertis | Ironclad |\n|---|---|---|\n| Starting price | Annual subscription, quote-based by contract volume and modules | Annual subscription, quote-based by seats and workflow volume |\n| Deployment | Cloud | Cloud |\n| Company size | Enterprise | Mid-market, Enterprise |\n| Stated ERP integrations | SAP, Microsoft Dynamics 365, Workday | SAP, NetSuite |\n| Vendor | Icertis | Ironclad, Inc. | [...] \n\n## Our take\n### Where Icertis leads\n- Stronger evidenced coverage on 10 of the 26 capabilities where they differ (led by negotiation playbooks and ai contract summarization).\n- Stated Microsoft Dynamics 365, Workday integration the alternative doesn't list.\n### Where Ironclad leads\n- Stronger evidenced coverage on 16 of the 26 capabilities where they differ (led by ai clause and metadata extraction and no-code workflow builder).\n- Stated NetSuite integration the alternative doesn't list. [...] \n## Icertis vs Ironclad \u2014 FAQs\n### Is Icertis or Ironclad better for ERP integration?\nBoth state integrations with SAP. Icertis additionally lists Microsoft Dynamics 365, Workday. Ironclad additionally lists NetSuite. Always verify the connector against your ERP version with a reference customer."
+    },
+    {
+      "title": "Icertis vs Agiloft: CLM Features, Pricing and Fit",
+      "url": "https://procurewave.com/icertis-vs-agiloft",
+      "content": "# Icertis vs Agiloft: Enterprise CLM Platforms Compared\n## At a glance\n| Item | Icertis | Agiloft CLM |\n|---|---|---|\n| Notable integrations | SAP Ariba, SAP S/4HANA, Microsoft Dynamics 365, Workday Financials, Salesforce, DocuSign, Adobe Sign; Coupa and NetSuite named on the procurement page | SAP Ariba, Coupa, Tradeshift, Zip, SAP, Oracle Fusion Cloud, NetSuite, Xero, Workday, Salesforce, DocuSign, Adobe Sign |"
+    },
+    {
+      "title": "14 Best Contract Lifecycle Management Software 2026",
+      "url": "https://www.anywherer.com/best-contract-lifecycle-management-software",
+      "content": "# Top 14 Contract Lifecycle Management Software Platforms for 2026\n## DocuSign CLM\nOur Verdict\n\nE-Signature-Led Lifecycle CLM\n\n### Icertis\n\nQuick Overview\n\nIcertis is enterprise contract intelligence with deep ERP integration into SAP and Dynamics, obligation management, and governance built for scale. It is one of the most recognized enterprise contract lifecycle management software vendors.\n\nSoftware Pros\n- Deep SAP and Dynamics integration\n- Enterprise-grade governance\n- Rich obligation management\n- Gartner-recognised leader\nSoftware Cons"
+    }
+  ],
+  "classification": {
+    "account_type": "ISV",
+    "fit_strength": "strong",
+    "platforms": [
+      "SAP",
+      "Salesforce",
+      "D365",
+      "Workday"
+    ],
+    "pain_point": "Building and maintaining prebuilt integrations and packaged connectors across multiple enterprise platforms (SAP S/4HANA, Dynamics 365, Salesforce, Workday) - manual integration configuration and connector upkeep at enterprise scale.",
+    "decision_maker_title": "VP of Strategic Alliances & Platform Integrations",
+    "recent_signal": "SAP took a financial investment stake in Icertis and the two jointly ship SAP Ariba Contract Intelligence by Icertis as an SAP Solution Extension; profile updated August 2026."
+  },
+  "email": "Icertis shipping SAP Ariba Contract Intelligence as an SAP Solution Extension, alongside packaged integrations for S/4HANA, Dynamics 365, Salesforce, and Workday, means your team owns a lot of connector upkeep across platforms. Keeping those prebuilt integrations current at enterprise scale is usually a manual, slow bottleneck.\n\nLab0's AI agents handle discovery, planning, configuration, testing, and change requests for SAP, Salesforce, D365, and Workday implementations, cutting delivery from months to days.\n\nWorth a brief conversation about applying that to your SAP Ariba or Dynamics 365 integration roadmap?",
+  "quality": {
+    "specificity_score": 7,
+    "relevance_score": 8,
+    "tone_score": 8,
+    "generic_phrases_flagged": [
+      "cutting delivery from months to days",
+      "Worth a brief conversation about",
+      "manual, slow bottleneck",
+      "across platforms"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Clarify the opening sentence so the link between Icertis's packaged integrations and the prospect's team workload is immediate; break the long first sentence into two for readability. Reference the prospect by name or a specific known implementation detail rather than leading with a general market observation. Keep the platform-specific CTA, but tie it to one known roadmap priority instead of presenting \"SAP Ariba or Dynamics 365\" as alternatives.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 1,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

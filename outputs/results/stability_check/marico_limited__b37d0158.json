@@ -1,0 +1,67 @@
+{
+  "company": "Marico Limited",
+  "descriptor": "Indian multinational consumer goods company headquartered in Mumbai, known for FMCG brands such as Parachute and Saffola.",
+  "timestamp": "2026-12-24T08:26:23.106217+00:00",
+  "search_results": [
+    {
+      "title": "Marico's Supply Chain Transformation with SAP and SCM | Devansh Gandhi posted on the topic | LinkedIn",
+      "url": "https://www.linkedin.com/posts/devansh-gandhi-748903235_marico-limited-detailed-case-study-activity-7371633299426889730-Flz2",
+      "content": "# Marico's Supply Chain Transformation with SAP and SCM\nRecently worked on an in depth case study of Marico Limited Ltd. that showcased how a leading FMCG company transformed its supply chain and warehouse management systems to overcome critical challenges. Marico was facing low demand forecast accuracy (70%), 30% distributor stock-outs, and rising excess inventory that hurt both cash flow and brand image. Their supply chain relied heavily on manual processes and Excel, with poor visibility across operations and the marketplace. [...] To break the cycle, Marico adopted a Big-Bang ERP & SCM approach, implementing SAP R/3 and mySAP APO simultaneously across factories, warehouses, distributors, and contract manufacturers. With cross-functional collaboration, vendor integration, and strong project governance, the company managed one of India\u2019s earliest and most ambitious ERP rollouts. - Challenges faced: > Forecast accuracy at just 70% 30% distributor stock-outs \u2192 significant lost sales > Excess inventory at distributor level: [...] \u20b94.3 Cr > Manual systems & Excel-based > planning leading to delays and errors - Solutions implemented: > Big-Bang ERP rollout: SAP R/3 + mySAP APO (Demand Forecasting, SNP, BI) > Full integration across 6 factories, 32 warehouses, and 15 contract manufacturers > Cross-functional team of 18 managers + 12 consultants + 4 SAP experts > 700 person-days of training for 60 power users - Results achieved (within 2 years): > 64% reduction in supply chain costs (\u20b91.35 Cr \u2192 \u20b948L) >"
+    },
+    {
+      "title": "ERP Implementation Case Study: Marico | PDF | Enterprise Resource Planning | Inventory",
+      "url": "https://www.scribd.com/document/975073721/Rakesh-Sir-Jaymeen",
+      "content": "The document presents a case study on the ERP implementation at Marico Ltd., a leading Indian FMCG company, highlighting the need for integration of fragmented systems and improved operational efficiency. The ERP system, implemented in phases starting in 2001, has transformed Marico's business processes, enabling real-time data access and better decision-making. Ultimately, the ERP initiative has positioned Marico for sustainable growth and digital transformation in a competitive market. [...] ERP Implementation Case Study: Marico"
+    },
+    {
+      "title": "Marico Industries: Supply Chain Insights | PDF | Supply Chain | Supply Chain Management",
+      "url": "https://www.scribd.com/presentation/483406956/Marico-C6-pptx",
+      "content": "Marico Industries is a leading Indian consumer goods company founded in 1988. It faced challenges with poor supply chain visibility and forecasting accuracy. Implementation of SAP helped integrate its transaction systems and improve visibility of internal operations and the marketplace. Marico selected mySAP SCM to enable collaborative forecasting and planning between manufacturing and warehouses."
+    },
+    {
+      "title": "MARICO AMS | SAP Application Managed Services",
+      "url": "https://inteliwaves.com/marico-ams-case-study",
+      "content": "G-1QCVL8E05H Skip to content\n\nInteliwaves_logo\n\nInteliwaves_logo\n\nContact Us\n\n \n\nsujane-waybill\n\n## MARICO SAP Application Managed Services\n\n## About Client\n\n\u201cMARICO\u201d is one of India\u2019s leading consumer products companies, in the global beauty and wellness space. Sujan Continental is a JV between the Sujan Group & Continental AG. It provides cost effective anti-vibration solutions for the automotive sector. [...] \n\n# Our Engagement\nInteliwaves is the SAP partner for Marico AMS & has been engaged with Marico since Jan 2023. Inteliwaves is associated with Marico for new development from 2020.\n## Key Client \u200bRequirements\n* Continuous Monitoring\n* Performance Optimization\n* Maintenance and Support\n## Our Approach\n* Deploy real-time monitoring to establish alerts for SAP system performance and conduct regular performance reviews.\n* Conduct regular assessments using SAP tools. [...] \n# Value Delivered by Inteliwaves\u200b\n* Inteliwaves has done SAP Implementation of M/S Marico.\n* MARICO SAP Application Management Services benefits from  continuous addressing the queries of business, change request, monitoring and performance optimization of their applications, ensuring they run efficiently and securely."
+    },
+    {
+      "title": "The Role Of ERP In Changing Business Competency",
+      "url": "https://www.ciotechoutlook.com/cioviewpoint/the-role-of-erp-in-changing-business-competency-nid-43-cid-9.html",
+      "content": "Girish Rao, Head IT, Marico Limited\n\nToday most of the Fast Moving Consumer Goods (FMCG) companies need to alliance their information base that has been amassed from unique sources. As FMCG companies have operations spanning world-wide, the foremost problem is data integration. To overcome this, the companies deploy ERP solutions that integrate and automate the business processes, promote common practices, share data across the organization, and provides real-time access to information. [...] Therefore, Marico implemented ERP solution in order to keep online information about their manufacturing plants, distribution points, distributors and retailers which lead to an increase in operational efficiency. Unlike other management information system, ERP systems are very complicated to implement. ERP system evaluation, vendor selection, ERP consultant, implementation plan and execution are the secret sauces for implementing a successful ERP. [...] To overcome this, Marico formed a layered structure enterprise where each and every end user has three level of support within the enterprise that ensures the rigor in terms of implementation as well as usage of the ERP system. Marico has over managed and over resourced the ERP team to certify that ERP system does not get diluted after it went live. Among other obstacles, having right IT infrastructure has been cited as the major barrier."
+    }
+  ],
+  "classification": {
+    "account_type": "Enterprise End-User",
+    "fit_strength": "strong",
+    "platforms": [
+      "SAP"
+    ],
+    "pain_point": "Manual, Excel-based supply chain planning causing delays and errors, with 70% demand forecast accuracy, 30% distributor stock-outs, and excess inventory during a big-bang SAP R/3 + mySAP APO rollout across factories, warehouses, and contract manufacturers.",
+    "decision_maker_title": "Head IT",
+    "recent_signal": "Inteliwaves has been engaged as Marico's SAP partner for SAP Application Managed Services since Jan 2023 and for new SAP development from 2020, indicating active ongoing SAP investment."
+  },
+  "email": "Head IT,\n\nMarico\u2019s big-bang SAP R/3 and mySAP APO rollout across six factories, 32 warehouses, and 15 contract manufacturers was a significant effort. Manual, Excel-based planning with 70% forecast accuracy and 30% distributor stock-outs creates pressure on the SAP landscape.\n\nLab0\u2019s AI agents handle discovery, planning, configuration, testing, and change requests for SAP implementations, cutting delivery time from months to days.\n\nSince Inteliwaves has managed Marico\u2019s SAP Application Managed Services since January 2023, do you have any SAP change requests or development work in the next quarter where faster delivery would help?",
+  "quality": {
+    "specificity_score": 10,
+    "relevance_score": 9,
+    "tone_score": 7,
+    "generic_phrases_flagged": [
+      "Head IT,",
+      "was a significant effort",
+      "creates pressure on the SAP landscape",
+      "where faster delivery would help"
+    ],
+    "blocking_issues": [],
+    "suggested_improvement": "Replace the impersonal 'Head IT,' salutation with a named contact if possible. Smooth the opening sentence so it reads more conversationally while retaining all Marico- and Inteliwaves-specific details. Soften the CTA to invite a conversation about upcoming SAP change requests rather than assuming immediate development work.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 2,
+  "final_validation_passed": true,
+  "fit_strength": "strong",
+  "ready_to_send": true,
+  "needs_review": false,
+  "email_skipped": false
+}

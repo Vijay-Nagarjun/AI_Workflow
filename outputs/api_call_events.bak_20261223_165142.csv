@@ -1,0 +1,1852 @@
+run_id,provider,operation,endpoint,attempt_number,success,status_code,error,timestamp
+8b1896ea40274aaabcb099c04cdd9009,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T06:48:26.083638+00:00
+8b1896ea40274aaabcb099c04cdd9009,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,"{""error"":{""message"":""Provider returned error"",""code"":400,""metadata"":{""raw"":""{\""status\"":400,\""title\"":\""Bad Request\"",\""detail\"":\""Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function",2026-12-20T06:48:27.724753+00:00
+4a6c34b52a3144baabe67f2cdc3ec334,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T06:48:39.817277+00:00
+4a6c34b52a3144baabe67f2cdc3ec334,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,"{""error"":{""message"":""Provider returned error"",""code"":400,""metadata"":{""raw"":""{\""status\"":400,\""title\"":\""Bad Request\"",\""detail\"":\""Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function",2026-12-20T06:48:40.877932+00:00
+077d9a97625e4f3eadb4a67572c685fa,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T07:21:02.620169+00:00
+077d9a97625e4f3eadb4a67572c685fa,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,Provider returned error,2026-12-20T07:21:04.344647+00:00
+654e94b0a20e4463aa3e1b2b3ca97e59,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T10:49:45.209630+00:00
+654e94b0a20e4463aa3e1b2b3ca97e59,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,Provider returned error,2026-12-20T10:49:47.959798+00:00
+28662b4e63234f918b06a849ad6c3b4a,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T10:53:45.024777+00:00
+28662b4e63234f918b06a849ad6c3b4a,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,"HTTP 400 from openrouter (https://openrouter.ai/api/v1/chat/completions)
+Request/Generation ID: gen-1797764033-a4akY0pbj7S0t1GU6C4T
+Provider response:
+{
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 400,
+    ""metadata"": {
+      ""raw"": ""{\""status\"":400,\""title\"":\""Bad Request\"",\""detail\"":\""Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\""}"",
+      ""provider_name"": ""Nvidia"",
+      ""is_byok"": false
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+}",2026-12-20T10:53:48.117045+00:00
+21b92efef530470bb481c80bde76e037,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T10:58:07.992982+00:00
+21b92efef530470bb481c80bde76e037,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,"HTTP 400 from openrouter (https://openrouter.ai/api/v1/chat/completions)
+Request/Generation ID: gen-1797764297-1TYUnaVi8kFD9B4FsWLx
+Provider response:
+{
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 400,
+    ""metadata"": {
+      ""raw"": ""{\""status\"":400,\""title\"":\""Bad Request\"",\""detail\"":\""Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\""}"",
+      ""provider_name"": ""Nvidia"",
+      ""is_byok"": false
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+}",2026-12-20T10:58:11.312423+00:00
+43d8f702289146f28ceb4190082cdd87,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T11:19:49.859652+00:00
+43d8f702289146f28ceb4190082cdd87,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,401,"HTTP 401 from openrouter (https://openrouter.ai/api/v1/chat/completions)
+Request/Generation ID: Not provided
+Provider response:
+{
+  ""error"": {
+    ""message"": ""User not found."",
+    ""code"": 401
+  }
+}",2026-12-20T11:19:51.947626+00:00
+c56933575ff24b26be55799fd7dc0abb,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T11:20:13.175576+00:00
+c56933575ff24b26be55799fd7dc0abb,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,401,"HTTP 401 from openrouter (https://openrouter.ai/api/v1/chat/completions)
+Request/Generation ID: Not provided
+Provider response:
+{
+  ""error"": {
+    ""message"": ""User not found."",
+    ""code"": 401
+  }
+}",2026-12-20T11:20:15.938244+00:00
+51af70426fbb4060a9f2b48929a0b3a0,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T11:28:12.464796+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:28:14.602392+00:00
+51af70426fbb4060a9f2b48929a0b3a0,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T11:28:23.392678+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:28:26.954404+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:28:50.918640+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:30:30.455518+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:31:04.749331+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:31:15.560822+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:32:47.130270+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:33:25.547515+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:33:35.682990+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:34:39.021674+00:00
+51af70426fbb4060a9f2b48929a0b3a0,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:35:24.811162+00:00
+50f46269a3d54d9581ee9e174fa9bcca,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T11:41:19.692290+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:41:21.314488+00:00
+50f46269a3d54d9581ee9e174fa9bcca,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T11:41:26.298261+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:41:28.787151+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:41:54.068128+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:42:43.011807+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:43:23.793965+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:43:33.459388+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:46:02.093947+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:46:30.952805+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:46:41.192124+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:47:58.833186+00:00
+50f46269a3d54d9581ee9e174fa9bcca,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T11:48:42.434829+00:00
+3b13ce611f1345bb9ec0e3c7f3e184f6,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:37:43.003100+00:00
+3b13ce611f1345bb9ec0e3c7f3e184f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:37:46.559259+00:00
+3b13ce611f1345bb9ec0e3c7f3e184f6,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:37:56.464430+00:00
+3b13ce611f1345bb9ec0e3c7f3e184f6,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:38:02.579329+00:00
+3b13ce611f1345bb9ec0e3c7f3e184f6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:38:33.399101+00:00
+3b13ce611f1345bb9ec0e3c7f3e184f6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:39:33.638949+00:00
+3b13ce611f1345bb9ec0e3c7f3e184f6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:39:57.608744+00:00
+f8f15e4f943b47e2b667d16bb7af4933,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:41:05.943793+00:00
+f8f15e4f943b47e2b667d16bb7af4933,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:41:09.115565+00:00
+f8f15e4f943b47e2b667d16bb7af4933,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:41:15.542295+00:00
+f8f15e4f943b47e2b667d16bb7af4933,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:41:18.295399+00:00
+f8f15e4f943b47e2b667d16bb7af4933,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:41:49.438181+00:00
+f8f15e4f943b47e2b667d16bb7af4933,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:42:36.942678+00:00
+f8f15e4f943b47e2b667d16bb7af4933,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:43:15.046989+00:00
+83ddc37b9d42410abb697d5abf231eb1,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:46:13.218161+00:00
+83ddc37b9d42410abb697d5abf231eb1,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797785181-8Aband48E6LpKarGcXNF)",2026-12-20T16:46:15.995187+00:00
+83ddc37b9d42410abb697d5abf231eb1,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797785185-F1HDJ9qy4KuWobC7oGp2)",2026-12-20T16:46:20.635240+00:00
+83ddc37b9d42410abb697d5abf231eb1,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,True,200,,2026-12-20T16:46:26.530190+00:00
+83ddc37b9d42410abb697d5abf231eb1,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:46:37.235901+00:00
+83ddc37b9d42410abb697d5abf231eb1,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:46:40.968340+00:00
+83ddc37b9d42410abb697d5abf231eb1,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:47:11.680364+00:00
+83ddc37b9d42410abb697d5abf231eb1,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:48:54.967412+00:00
+83ddc37b9d42410abb697d5abf231eb1,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:49:24.390043+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:50:15.897672+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:50:18.113602+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:50:29.264665+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:50:33.414475+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:50:50.216019+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:51:57.482849+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:52:14.955542+00:00
+4ec6ace2de6c4bf6b0513d46695bfc05,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:52:43.454495+00:00
+0c3fefdccf1244b2836f0bf00294dac9,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:54:28.033927+00:00
+0c3fefdccf1244b2836f0bf00294dac9,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:54:31.186539+00:00
+0c3fefdccf1244b2836f0bf00294dac9,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T16:54:37.111825+00:00
+0c3fefdccf1244b2836f0bf00294dac9,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:54:40.416815+00:00
+0c3fefdccf1244b2836f0bf00294dac9,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797785719-EoX8V0Xc4aLjahCd10UG)",2026-12-20T16:55:15.285271+00:00
+0c3fefdccf1244b2836f0bf00294dac9,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,2,True,200,,2026-12-20T16:55:19.795455+00:00
+0c3fefdccf1244b2836f0bf00294dac9,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:56:39.909856+00:00
+0c3fefdccf1244b2836f0bf00294dac9,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T16:57:49.125849+00:00
+f1c876c5d17b43ccb7979afce82c85e3,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:00:15.718368+00:00
+f1c876c5d17b43ccb7979afce82c85e3,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:00:18.235663+00:00
+f1c876c5d17b43ccb7979afce82c85e3,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:00:26.270729+00:00
+f1c876c5d17b43ccb7979afce82c85e3,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:00:29.691908+00:00
+f1c876c5d17b43ccb7979afce82c85e3,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:00:46.176794+00:00
+f1c876c5d17b43ccb7979afce82c85e3,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit"",
+    ""code"": 429,
+    ""metadata"": {
+      ""headers"": {
+        ""X-RateLimit-Limit"": ""50"",
+        ""X-RateLimit-Remaining"": ""0"",
+        ""X-RateLimit-Reset"": ""1797811200000""
+      },
+      ""limit_source"": ""openrouter_free_tier_daily"",
+      ""remedy_hint"": ""Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit."",
+      ""provider_name"": null
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797786157-NSU8XYv5SlitImzFdVup)",2026-12-20T17:02:32.885961+00:00
+f1c876c5d17b43ccb7979afce82c85e3,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit"",
+    ""code"": 429,
+    ""metadata"": {
+      ""headers"": {
+        ""X-RateLimit-Limit"": ""50"",
+        ""X-RateLimit-Remaining"": ""0"",
+        ""X-RateLimit-Reset"": ""1797811200000""
+      },
+      ""limit_source"": ""openrouter_free_tier_daily"",
+      ""remedy_hint"": ""Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit."",
+      ""provider_name"": null
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797786161-x6xm4IgfAkgbinAFF9cv)",2026-12-20T17:02:37.070825+00:00
+f1c876c5d17b43ccb7979afce82c85e3,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit"",
+    ""code"": 429,
+    ""metadata"": {
+      ""headers"": {
+        ""X-RateLimit-Limit"": ""50"",
+        ""X-RateLimit-Remaining"": ""0"",
+        ""X-RateLimit-Reset"": ""1797811200000""
+      },
+      ""limit_source"": ""openrouter_free_tier_daily"",
+      ""remedy_hint"": ""Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit."",
+      ""provider_name"": null
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797786166-NkE013KA765gUMca96hM)",2026-12-20T17:02:41.988925+00:00
+eec8f47c4a5a41da81b88a68e3f295e0,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:03:43.680834+00:00
+eec8f47c4a5a41da81b88a68e3f295e0,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:03:45.805116+00:00
+eec8f47c4a5a41da81b88a68e3f295e0,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:03:52.987037+00:00
+eec8f47c4a5a41da81b88a68e3f295e0,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:03:56.113095+00:00
+eec8f47c4a5a41da81b88a68e3f295e0,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:04:27.423954+00:00
+eec8f47c4a5a41da81b88a68e3f295e0,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:05:23.169918+00:00
+eec8f47c4a5a41da81b88a68e3f295e0,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:05:44.775534+00:00
+40d84ca43d8c4669ae8760080f75d5c4,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:06:22.552322+00:00
+40d84ca43d8c4669ae8760080f75d5c4,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:06:25.490671+00:00
+40d84ca43d8c4669ae8760080f75d5c4,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:06:41.455531+00:00
+40d84ca43d8c4669ae8760080f75d5c4,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:06:45.409516+00:00
+40d84ca43d8c4669ae8760080f75d5c4,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:07:28.915783+00:00
+40d84ca43d8c4669ae8760080f75d5c4,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:08:24.931838+00:00
+40d84ca43d8c4669ae8760080f75d5c4,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:09:07.531702+00:00
+ea9f8b4e7be24221b560cc32de1330f6,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:10:40.563579+00:00
+ea9f8b4e7be24221b560cc32de1330f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:10:43.171528+00:00
+ea9f8b4e7be24221b560cc32de1330f6,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:10:48.556924+00:00
+ea9f8b4e7be24221b560cc32de1330f6,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:10:52.595399+00:00
+ea9f8b4e7be24221b560cc32de1330f6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:11:16.963932+00:00
+ea9f8b4e7be24221b560cc32de1330f6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:12:14.917572+00:00
+ea9f8b4e7be24221b560cc32de1330f6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:12:33.561698+00:00
+ea9f8b4e7be24221b560cc32de1330f6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:12:39.394874+00:00
+f7af2d9e337146979e42034c58dbf201,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:13:37.641595+00:00
+f7af2d9e337146979e42034c58dbf201,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:13:40.228656+00:00
+f7af2d9e337146979e42034c58dbf201,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:14:23.805151+00:00
+f7af2d9e337146979e42034c58dbf201,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:14:27.839363+00:00
+f7af2d9e337146979e42034c58dbf201,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:14:56.934182+00:00
+f7af2d9e337146979e42034c58dbf201,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:15:47.009270+00:00
+f7af2d9e337146979e42034c58dbf201,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:16:20.899435+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:17:00.677555+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3M69NEWsTKC5NXIuemlJ7aziJie""
+} (Request ID: gen-1797787027-xYt5NFrxuHr2tKhzR7YF)",2026-12-20T17:17:03.387304+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,True,200,,2026-12-20T17:17:07.697977+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:17:14.640012+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:17:18.133047+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:17:46.803582+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:18:34.907964+00:00
+8f9e97ef89bb493480b5f6303f0fb1d6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:19:04.834359+00:00
+5405f6b432384cea80f0065f20c6a423,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:20:29.160570+00:00
+5405f6b432384cea80f0065f20c6a423,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:20:31.771126+00:00
+5405f6b432384cea80f0065f20c6a423,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:20:37.314857+00:00
+5405f6b432384cea80f0065f20c6a423,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:20:40.884102+00:00
+5405f6b432384cea80f0065f20c6a423,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:21:06.689462+00:00
+5405f6b432384cea80f0065f20c6a423,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:22:19.412491+00:00
+5405f6b432384cea80f0065f20c6a423,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:22:51.035868+00:00
+0694ee97e9a34183971d262b8cd3cce9,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:23:28.821864+00:00
+0694ee97e9a34183971d262b8cd3cce9,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:23:31.483919+00:00
+0694ee97e9a34183971d262b8cd3cce9,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:23:37.921669+00:00
+0694ee97e9a34183971d262b8cd3cce9,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:23:41.891697+00:00
+0694ee97e9a34183971d262b8cd3cce9,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:24:13.749366+00:00
+0694ee97e9a34183971d262b8cd3cce9,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:24:54.949104+00:00
+0694ee97e9a34183971d262b8cd3cce9,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:25:24.332131+00:00
+d15d0b6de746419997ce8b0c5f3a729c,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:25:59.426642+00:00
+d15d0b6de746419997ce8b0c5f3a729c,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:26:02.221295+00:00
+d15d0b6de746419997ce8b0c5f3a729c,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:26:10.465359+00:00
+d15d0b6de746419997ce8b0c5f3a729c,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:26:14.099500+00:00
+d15d0b6de746419997ce8b0c5f3a729c,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:26:42.575599+00:00
+d15d0b6de746419997ce8b0c5f3a729c,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:28:00.800941+00:00
+d15d0b6de746419997ce8b0c5f3a729c,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:28:26.091912+00:00
+c48bfc6319bc4461830f428b7651eac3,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:29:14.629460+00:00
+c48bfc6319bc4461830f428b7651eac3,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:29:17.303973+00:00
+c48bfc6319bc4461830f428b7651eac3,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-20T17:29:24.720511+00:00
+c48bfc6319bc4461830f428b7651eac3,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:29:28.454787+00:00
+c48bfc6319bc4461830f428b7651eac3,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3M69NEWsTKC5NXIuemlJ7aziJie""
+} (Request ID: gen-1797787796-Z643TjmAmYC7DLXmtkrW)",2026-12-20T17:29:51.968931+00:00
+c48bfc6319bc4461830f428b7651eac3,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,2,True,200,,2026-12-20T17:29:56.305644+00:00
+c48bfc6319bc4461830f428b7651eac3,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:30:45.067584+00:00
+c48bfc6319bc4461830f428b7651eac3,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-20T17:31:12.598482+00:00
+f8479382ceff4ac49cd53c9e174c98fa,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T05:06:07.716512+00:00
+f8479382ceff4ac49cd53c9e174c98fa,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3M69NEWsTKC5NXIuemlJ7aziJie""
+} (Request ID: gen-1797829618-s2XRXcxakzgpIFrADhGg)",2026-12-21T05:06:10.702461+00:00
+f8479382ceff4ac49cd53c9e174c98fa,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3M69NEWsTKC5NXIuemlJ7aziJie""
+} (Request ID: gen-1797829665-4xViz0bWFLjqGjLiTvdM)",2026-12-21T05:06:58.114081+00:00
+f8479382ceff4ac49cd53c9e174c98fa,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3M69NEWsTKC5NXIuemlJ7aziJie""
+} (Request ID: gen-1797829714-usY8x8DgtnoX3hVOGy1A)",2026-12-21T05:07:45.942064+00:00
+cb8aec77afea493580f6d5201726c052,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T05:22:20.350545+00:00
+cb8aec77afea493580f6d5201726c052,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797830548-BTPYM58lrnQRGUeor43q)",2026-12-21T05:22:22.790388+00:00
+cb8aec77afea493580f6d5201726c052,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797830552-mJVhksEw5ZPqHI8HViOk)",2026-12-21T05:22:27.313718+00:00
+cb8aec77afea493580f6d5201726c052,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797830558-qxI28lzn2Ll3mh3qG6ZY)",2026-12-21T05:22:32.980450+00:00
+c9d764937ad44ba59d5be587810d289c,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T05:37:30.443936+00:00
+c9d764937ad44ba59d5be587810d289c,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797831458-jBJARU5iOEbJnojA5qN8)",2026-12-21T05:37:33.131606+00:00
+c9d764937ad44ba59d5be587810d289c,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797831462-oI9oRqcpbf0AOGYyJAyS)",2026-12-21T05:37:37.695854+00:00
+c9d764937ad44ba59d5be587810d289c,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797831468-ARtKzOiIP8tv67R5WnlG)",2026-12-21T05:37:43.499428+00:00
+3280ddfb0ea14be7a0d047ba73080e54,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T05:52:57.976197+00:00
+3280ddfb0ea14be7a0d047ba73080e54,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797832383-SWRtvCUEPJsFlQ8ERpj8)",2026-12-21T05:52:59.000779+00:00
+3280ddfb0ea14be7a0d047ba73080e54,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797832386-dCGZK6uAXWbJg2jnn5FS)",2026-12-21T05:53:02.676108+00:00
+3280ddfb0ea14be7a0d047ba73080e54,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797832391-CY5wMcGN46SOLTBD5RAK)",2026-12-21T05:53:07.459847+00:00
+645d91d2e3e14be39ed026fbc639f1b5,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T06:16:29.367281+00:00
+645d91d2e3e14be39ed026fbc639f1b5,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,"HTTP 400 from openrouter (https://openrouter.ai/api/v1/chat/completions)
+Request/Generation ID: gen-1797833795-HABYOPIY8Bo36HONFbW8
+Provider response:
+{
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 400,
+    ""metadata"": {
+      ""raw"": ""{\""status\"":400,\""title\"":\""Bad Request\"",\""detail\"":\""Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\""}"",
+      ""provider_name"": ""Nvidia"",
+      ""is_byok"": false
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+}",2026-12-21T06:16:31.324018+00:00
+84bb3aca24494d93b69e609a39cde499,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T06:32:58.734013+00:00
+84bb3aca24494d93b69e609a39cde499,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,400,"HTTP 400 from openrouter (https://openrouter.ai/api/v1/chat/completions)
+Request/Generation ID: gen-1797834784-OZ02isZgI0LYvJ2Wt4D6
+Provider response:
+{
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 400,
+    ""metadata"": {
+      ""raw"": ""{\""status\"":400,\""title\"":\""Bad Request\"",\""detail\"":\""Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\""}"",
+      ""provider_name"": ""Nvidia"",
+      ""is_byok"": false
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+}",2026-12-21T06:33:00.429561+00:00
+534193f028ac4a2db44c961396be243e,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T06:38:19.648283+00:00
+534193f028ac4a2db44c961396be243e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797835104-niDsrX21JAfu2k3R2ST5)",2026-12-21T06:38:20.835187+00:00
+534193f028ac4a2db44c961396be243e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797835107-pkwxjujNVo3PjivdZCrX)",2026-12-21T06:38:23.598662+00:00
+534193f028ac4a2db44c961396be243e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797835111-WfHOFfxAVSUeEAkRElgO)",2026-12-21T06:38:27.944303+00:00
+f7083ddf008c427ca95b2099a6de4b59,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T10:15:43.518819+00:00
+f7083ddf008c427ca95b2099a6de4b59,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848152-ug1BZEUwTpyLXs0Z0spo)",2026-12-21T10:15:47.417366+00:00
+f7083ddf008c427ca95b2099a6de4b59,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848158-pRRti0ZWEhhV7sbHeWmP)",2026-12-21T10:15:51.873316+00:00
+f7083ddf008c427ca95b2099a6de4b59,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848164-bDTHlBi4AWFPJj1ZCAu4)",2026-12-21T10:15:58.970953+00:00
+dfd61a0ae8e74192858219e0462b32fb,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T10:22:07.331212+00:00
+dfd61a0ae8e74192858219e0462b32fb,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""PrimeIntellect"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""rate_limited"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 1,
+      ""retry_after_seconds_raw"": 1,
+      ""headers"": {
+        ""Retry-After"": ""1""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848535-wwpoLMLfqX7XxXipqtEF)",2026-12-21T10:22:09.757611+00:00
+dfd61a0ae8e74192858219e0462b32fb,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""PrimeIntellect"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""rate_limited"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 1,
+      ""retry_after_seconds_raw"": 1,
+      ""headers"": {
+        ""Retry-After"": ""1""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848539-5R9YrEo1uoZlyEHGTBqO)",2026-12-21T10:22:14.167533+00:00
+dfd61a0ae8e74192858219e0462b32fb,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""PrimeIntellect"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""rate_limited"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 1,
+      ""retry_after_seconds_raw"": 1,
+      ""headers"": {
+        ""Retry-After"": ""1""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848544-0jhmMPnr8BJdmenwDGPI)",2026-12-21T10:22:19.632408+00:00
+18cf55f7627f4a96909d9526969f9185,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T10:24:28.995001+00:00
+18cf55f7627f4a96909d9526969f9185,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T10:24:31.474348+00:00
+18cf55f7627f4a96909d9526969f9185,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-21T10:24:39.242586+00:00
+18cf55f7627f4a96909d9526969f9185,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""PrimeIntellect"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""rate_limited"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 1,
+      ""retry_after_seconds_raw"": 1,
+      ""headers"": {
+        ""Retry-After"": ""1""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848687-EmINN1Ycz9Pek3AFptrE)",2026-12-21T10:24:43.257812+00:00
+18cf55f7627f4a96909d9526969f9185,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,2,True,200,,2026-12-21T10:24:47.180747+00:00
+18cf55f7627f4a96909d9526969f9185,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""PrimeIntellect"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""rate_limited"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 1,
+      ""retry_after_seconds_raw"": 1,
+      ""headers"": {
+        ""Retry-After"": ""1""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848715-uhSHvlnangXYYuOA0rDi)",2026-12-21T10:25:11.944765+00:00
+18cf55f7627f4a96909d9526969f9185,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""PrimeIntellect"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""rate_limited"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 1,
+      ""retry_after_seconds_raw"": 1,
+      ""headers"": {
+        ""Retry-After"": ""1""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848719-Viiw5S26XNQEL4Mw7dQ8)",2026-12-21T10:25:14.770939+00:00
+18cf55f7627f4a96909d9526969f9185,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""PrimeIntellect"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""rate_limited"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 1,
+      ""retry_after_seconds_raw"": 1,
+      ""headers"": {
+        ""Retry-After"": ""1""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797848725-NNsvCryQgjVWRok4TeFl)",2026-12-21T10:25:20.351562+00:00
+80a0a140409544b3aab3c6fcb3760be7,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T10:36:29.248344+00:00
+80a0a140409544b3aab3c6fcb3760be7,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797849394-wlmDVIjf3I2PBjQitvIS)",2026-12-21T10:36:30.337852+00:00
+80a0a140409544b3aab3c6fcb3760be7,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797849397-OtX5UMNxHm4QrzKIouGf)",2026-12-21T10:36:33.750528+00:00
+80a0a140409544b3aab3c6fcb3760be7,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797849401-4Oq5gpUEYmhI1iHfoU9y)",2026-12-21T10:36:37.979194+00:00
+d2b1a77e59184b5898252a4d573cd07e,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T12:48:39.219703+00:00
+d2b1a77e59184b5898252a4d573cd07e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797857329-tdzRzoKuBZc7x5eIzTwI)",2026-12-21T12:48:42.159558+00:00
+d2b1a77e59184b5898252a4d573cd07e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797857332-NJf3CDKQQpt1swKAQBEN)",2026-12-21T12:48:47.650229+00:00
+d2b1a77e59184b5898252a4d573cd07e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797857338-pL6ccEvxP2lOwM7faqVw)",2026-12-21T12:48:52.327577+00:00
+30e8558b1d9c424eab3fca0297b74213,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T12:55:19.940816+00:00
+30e8558b1d9c424eab3fca0297b74213,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797857728-ZVrEGMG6hnDPj4rxIhip)",2026-12-21T12:55:22.695796+00:00
+30e8558b1d9c424eab3fca0297b74213,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797857732-stLUXMccY3g2n1w09wIB)",2026-12-21T12:55:26.927039+00:00
+30e8558b1d9c424eab3fca0297b74213,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797857737-Uf3N2McGofxHC9Vh9LXd)",2026-12-21T12:55:32.116329+00:00
+52077c04e4a441838ddb518550c6e0f6,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T13:16:53.928088+00:00
+52077c04e4a441838ddb518550c6e0f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T13:16:56.624264+00:00
+52077c04e4a441838ddb518550c6e0f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797859027-W2zDWvC4sBKBBqQj9z7Y)",2026-12-21T13:17:01.445440+00:00
+52077c04e4a441838ddb518550c6e0f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,True,200,,2026-12-21T13:17:05.587069+00:00
+52077c04e4a441838ddb518550c6e0f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797859036-3YeLlMQd9o1W7xyEbtxH)",2026-12-21T13:17:10.142754+00:00
+52077c04e4a441838ddb518550c6e0f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797859039-vOeZNog07xiHXxQOZ9o6)",2026-12-21T13:17:14.146535+00:00
+52077c04e4a441838ddb518550c6e0f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797859045-4kbkFLSvo8W04SbJoj6z)",2026-12-21T13:17:19.624936+00:00
+150eb01f1f8e444f93b75d82a7af0741,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T16:29:36.314772+00:00
+150eb01f1f8e444f93b75d82a7af0741,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797870584-UFCkKsFMeJOVrX3G3kKD)",2026-12-21T16:29:39.118459+00:00
+150eb01f1f8e444f93b75d82a7af0741,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797870588-ofeaLkbTwDMvcinOMCch)",2026-12-21T16:29:43.449579+00:00
+150eb01f1f8e444f93b75d82a7af0741,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797870594-vb0YVaR1S1ZFhvuYBfSs)",2026-12-21T16:29:49.078450+00:00
+6ca8f1ec849b4b1f87370775e31e45da,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-21T16:47:35.137245+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:47:37.099340+00:00
+6ca8f1ec849b4b1f87370775e31e45da,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-21T16:48:08.717267+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:48:11.736580+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:48:55.985495+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:52:30.643527+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:53:07.817482+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:53:40.655834+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:54:37.279662+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:55:18.970200+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:55:37.385448+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:56:40.155038+00:00
+6ca8f1ec849b4b1f87370775e31e45da,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-21T16:57:09.560793+00:00
+c9e8534297d649dda926c2d9b24aece4,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T02:21:09.961146+00:00
+c9e8534297d649dda926c2d9b24aece4,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906122-d5ubL2RYYiNC1NU9ZXe0)",2026-12-22T02:21:14.558930+00:00
+c9e8534297d649dda926c2d9b24aece4,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906167-tKdAzvmSe0g6vChtBqfi)",2026-12-22T02:22:00.384719+00:00
+c9e8534297d649dda926c2d9b24aece4,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906215-CFSlXMXK3MKVwebfNm8E)",2026-12-22T02:22:46.649608+00:00
+f0708d11b81746b9acbbc1eb57de374b,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T02:25:10.058048+00:00
+f0708d11b81746b9acbbc1eb57de374b,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906361-792eeXIiF3SeVjkueUyi)",2026-12-22T02:25:13.656328+00:00
+f0708d11b81746b9acbbc1eb57de374b,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906414-bbMo3odwP37gc3TktxLT)",2026-12-22T02:26:03.512080+00:00
+f0708d11b81746b9acbbc1eb57de374b,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906465-GW0JtLEFKqGWKfrcxic9)",2026-12-22T02:26:56.938136+00:00
+1ba78aa9880d4156ba647939f477198e,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T02:28:23.743211+00:00
+1ba78aa9880d4156ba647939f477198e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906557-ud2x0TbVYFMrk76RINGC)",2026-12-22T02:28:28.854178+00:00
+1ba78aa9880d4156ba647939f477198e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906608-6EFbR3HMo38SEKlEweF9)",2026-12-22T02:29:20.262139+00:00
+1ba78aa9880d4156ba647939f477198e,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Decart"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""overloaded"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing."",
+      ""retry_after_seconds"": 5,
+      ""retry_after_seconds_raw"": 5,
+      ""headers"": {
+        ""Retry-After"": ""5""
+      }
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+} (Request ID: gen-1797906659-AS8miJnqbo0RjpTB2fN6)",2026-12-22T02:30:11.107754+00:00
+588636a4f81f4f28bd3b768f049a6df9,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T05:41:40.765249+00:00
+588636a4f81f4f28bd3b768f049a6df9,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:41:43.749892+00:00
+588636a4f81f4f28bd3b768f049a6df9,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T05:41:49.845999+00:00
+588636a4f81f4f28bd3b768f049a6df9,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:41:54.604971+00:00
+588636a4f81f4f28bd3b768f049a6df9,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:42:05.348025+00:00
+588636a4f81f4f28bd3b768f049a6df9,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:42:11.182039+00:00
+588636a4f81f4f28bd3b768f049a6df9,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:42:16.416760+00:00
+50911747dce54555bdf56dc121d9905b,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T05:43:52.005769+00:00
+50911747dce54555bdf56dc121d9905b,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:43:55.638236+00:00
+50911747dce54555bdf56dc121d9905b,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T05:44:02.359303+00:00
+50911747dce54555bdf56dc121d9905b,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:44:04.750809+00:00
+50911747dce54555bdf56dc121d9905b,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:44:13.659630+00:00
+50911747dce54555bdf56dc121d9905b,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:44:26.971981+00:00
+50911747dce54555bdf56dc121d9905b,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T05:44:34.143300+00:00
+a77af07ef4d846efb596e795bfdd47f6,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:06:57.781059+00:00
+a77af07ef4d846efb596e795bfdd47f6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:06:59.888797+00:00
+a77af07ef4d846efb596e795bfdd47f6,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:07:15.909711+00:00
+a77af07ef4d846efb596e795bfdd47f6,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:07:19.250696+00:00
+435f8b378fe04ee380b38c8b412ed3db,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:08:09.974538+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:08:12.736777+00:00
+435f8b378fe04ee380b38c8b412ed3db,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:08:16.292649+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:08:18.925667+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:08:23.608626+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:08:28.047549+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:08:39.516948+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:08:56.184963+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:09:05.733164+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:09:16.178166+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:09:25.119464+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:09:32.562617+00:00
+435f8b378fe04ee380b38c8b412ed3db,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:09:39.831668+00:00
+1149ba802e8944e4990c755e3cb3e097,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:11:56.383611+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:11:57.683721+00:00
+1149ba802e8944e4990c755e3cb3e097,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:12:02.097217+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:04.834338+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:10.780798+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:15.100971+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:21.325961+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:28.398737+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:33.524008+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:43.248973+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:53.960245+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:12:57.672027+00:00
+1149ba802e8944e4990c755e3cb3e097,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,False,404,"HTTP 404 from openrouter (https://openrouter.ai/api/v1/chat/completions)
+Request/Generation ID: gen-1797919993-ahyoOKPIdO0i6fYPmxvv
+Provider response:
+{
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 404,
+    ""metadata"": {
+      ""raw"": ""{\""status\"":404,\""title\"":\""Not Found\"",\""detail\"":\""Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\""}"",
+      ""provider_name"": ""Nvidia"",
+      ""is_byok"": false
+    }
+  },
+  ""user_id"": ""user_3NlpEa4riP7VorMCfFKHnOz7zeJ""
+}",2026-12-22T06:13:08.036080+00:00
+6b037cb5dbc245169fc67f214f7a26b7,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:20:19.149248+00:00
+6b037cb5dbc245169fc67f214f7a26b7,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797920425-oy7MOSFqm1tDbIknCNfD)",2026-12-22T06:20:20.662887+00:00
+6b037cb5dbc245169fc67f214f7a26b7,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797920428-LiZfa9naFMjvhZ6A9RVE)",2026-12-22T06:20:23.501338+00:00
+6b037cb5dbc245169fc67f214f7a26b7,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 429,
+    ""metadata"": {
+      ""raw"": ""google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok"",
+      ""provider_name"": ""Google AI Studio"",
+      ""is_byok"": false,
+      ""provider_error_code"": ""429"",
+      ""limit_source"": ""upstream_provider_shared_pool"",
+      ""remedy_hint"": ""Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.""
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797920432-vq7spQfhonUVNGOnua19)",2026-12-22T06:20:27.702497+00:00
+a67936c934ee468b9a2d18bdf39f8d4c,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:22:50.661230+00:00
+a67936c934ee468b9a2d18bdf39f8d4c,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:22:52.729164+00:00
+a67936c934ee468b9a2d18bdf39f8d4c,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:23:06.505615+00:00
+a67936c934ee468b9a2d18bdf39f8d4c,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:23:09.830658+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:24:26.593802+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:24:29.387095+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:24:43.184287+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:24:46.187032+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:25:29.597284+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:26:14.038900+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:27:07.682822+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:28:11.285930+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:29:11.718331+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:29:49.850986+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:31:18.414885+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:32:21.961084+00:00
+2c13cd3fd689496fac0a5edbb083a9c6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:33:57.604637+00:00
+3c6854442e8b44398059c221598c7a49,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:38:20.866924+00:00
+3c6854442e8b44398059c221598c7a49,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,False,502,"HTTP 502 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 502,
+    ""metadata"": {
+      ""raw"": ""error code: 502\n"",
+      ""provider_name"": ""Nvidia"",
+      ""is_byok"": false
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1797921507-ll7J20lytfY2QAPtTIFr)",2026-12-22T06:38:22.633981+00:00
+3c6854442e8b44398059c221598c7a49,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,2,True,200,,2026-12-22T06:38:26.070042+00:00
+3c6854442e8b44398059c221598c7a49,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:38:36.450166+00:00
+3c6854442e8b44398059c221598c7a49,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:38:39.308181+00:00
+3c6854442e8b44398059c221598c7a49,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:39:15.329890+00:00
+3c6854442e8b44398059c221598c7a49,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:39:42.902815+00:00
+fbe7486101404912afe9ebed39865763,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:41:02.837891+00:00
+fbe7486101404912afe9ebed39865763,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:41:04.113022+00:00
+fbe7486101404912afe9ebed39865763,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T06:41:12.487035+00:00
+fbe7486101404912afe9ebed39865763,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:41:14.752553+00:00
+fbe7486101404912afe9ebed39865763,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:41:46.297444+00:00
+fbe7486101404912afe9ebed39865763,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:42:25.405611+00:00
+fbe7486101404912afe9ebed39865763,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:42:57.050382+00:00
+fbe7486101404912afe9ebed39865763,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:45:47.244910+00:00
+fbe7486101404912afe9ebed39865763,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:46:26.053220+00:00
+fbe7486101404912afe9ebed39865763,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T06:46:56.255809+00:00
+0c901fb473a841c992af163289acfb96,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T10:43:52.416600+00:00
+0c901fb473a841c992af163289acfb96,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:43:54.985028+00:00
+0c901fb473a841c992af163289acfb96,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T10:44:14.382193+00:00
+0c901fb473a841c992af163289acfb96,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:44:18.088119+00:00
+0c901fb473a841c992af163289acfb96,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:44:50.470630+00:00
+0c901fb473a841c992af163289acfb96,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:45:38.595630+00:00
+0c901fb473a841c992af163289acfb96,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:46:19.867061+00:00
+0c901fb473a841c992af163289acfb96,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:46:57.553227+00:00
+0c901fb473a841c992af163289acfb96,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:47:36.870470+00:00
+0c901fb473a841c992af163289acfb96,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:48:10.992554+00:00
+0c901fb473a841c992af163289acfb96,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:49:37.088221+00:00
+0c901fb473a841c992af163289acfb96,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:50:36.288106+00:00
+0c901fb473a841c992af163289acfb96,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T10:51:14.161366+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:01:40.954878+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:01:43.852888+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:02:04.324158+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:02:08.305289+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:03:08.520862+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:03:37.388298+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:04:24.195759+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:04:59.315969+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:05:38.429101+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:06:03.504118+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:06:26.863968+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:07:03.832405+00:00
+5f9a9d5b2a7b4e92b2949b1a46d74f10,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:07:34.871550+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:12:47.220694+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:12:49.855511+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:13:02.388784+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:13:06.537347+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:13:31.522039+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:14:03.638912+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:14:38.815763+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:15:00.611646+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:15:48.535148+00:00
+1ff5a77fe76347e7af3ea7f8077dadfc,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:16:23.350557+00:00
+3c56d7ec477840b68b15f8b6f99c2368,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:17:52.164748+00:00
+3c56d7ec477840b68b15f8b6f99c2368,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:17:55.105159+00:00
+3c56d7ec477840b68b15f8b6f99c2368,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:27:18.697056+00:00
+3c56d7ec477840b68b15f8b6f99c2368,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:27:23.136542+00:00
+3c56d7ec477840b68b15f8b6f99c2368,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:28:14.439219+00:00
+3c56d7ec477840b68b15f8b6f99c2368,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:28:46.983816+00:00
+3c56d7ec477840b68b15f8b6f99c2368,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:29:23.239949+00:00
+c5244659b3e943f3afa7079b8b9ad19a,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:31:08.839989+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:31:12.503881+00:00
+c5244659b3e943f3afa7079b8b9ad19a,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:35:56.368029+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:35:59.839561+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:37:52.582191+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:38:24.014708+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:39:04.957909+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:40:35.604666+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:41:15.739614+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:41:51.994543+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:42:26.808221+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:43:38.792437+00:00
+c5244659b3e943f3afa7079b8b9ad19a,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:44:47.613232+00:00
+082adf522ac44682a5fcc2cc147da44a,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:46:07.644714+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:46:10.347786+00:00
+082adf522ac44682a5fcc2cc147da44a,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:47:57.091815+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:48:01.259329+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:48:25.855889+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:48:45.587980+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:49:21.644863+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:49:59.537856+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:50:26.251136+00:00
+082adf522ac44682a5fcc2cc147da44a,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:50:42.424776+00:00
+3729eb36967d485c8f41913adddb3788,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:51:37.865148+00:00
+3729eb36967d485c8f41913adddb3788,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:51:41.202380+00:00
+3729eb36967d485c8f41913adddb3788,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:51:52.504496+00:00
+3729eb36967d485c8f41913adddb3788,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:51:56.252571+00:00
+3729eb36967d485c8f41913adddb3788,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:52:18.576916+00:00
+3729eb36967d485c8f41913adddb3788,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:52:59.496062+00:00
+3729eb36967d485c8f41913adddb3788,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:53:32.613987+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:56:46.250993+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:56:47.891409+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T11:56:55.236537+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:56:58.122983+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:57:30.280637+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:57:49.119747+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:58:18.112154+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:59:15.958261+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T11:59:57.428415+00:00
+874ecf1aadbd46a3bb99f6ff81e3b43d,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:00:28.015393+00:00
+60878043b53b465c92e932761e901196,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:06:57.781187+00:00
+60878043b53b465c92e932761e901196,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:06:59.443556+00:00
+60878043b53b465c92e932761e901196,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:07:14.988161+00:00
+60878043b53b465c92e932761e901196,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:07:17.253667+00:00
+60878043b53b465c92e932761e901196,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:07:43.001208+00:00
+60878043b53b465c92e932761e901196,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:08:03.337752+00:00
+60878043b53b465c92e932761e901196,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:08:47.252490+00:00
+60878043b53b465c92e932761e901196,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:09:22.583997+00:00
+60878043b53b465c92e932761e901196,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:10:13.269082+00:00
+60878043b53b465c92e932761e901196,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:10:37.027447+00:00
+60878043b53b465c92e932761e901196,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:11:21.585958+00:00
+60878043b53b465c92e932761e901196,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:12:33.762929+00:00
+60878043b53b465c92e932761e901196,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:13:16.354481+00:00
+66a011afa82a4b15a4e902f40510a031,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:14:58.546915+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:15:00.092053+00:00
+66a011afa82a4b15a4e902f40510a031,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:15:12.263575+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:15:14.859836+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:15:40.791717+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:16:32.045351+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:17:10.773258+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:17:29.667988+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:18:13.364857+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:19:06.082261+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:19:41.290801+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:20:26.139820+00:00
+66a011afa82a4b15a4e902f40510a031,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:21:07.196560+00:00
+eca09f6a2628440baf0becdca0a62995,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:22:06.751947+00:00
+eca09f6a2628440baf0becdca0a62995,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:22:08.327948+00:00
+eca09f6a2628440baf0becdca0a62995,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:22:26.295161+00:00
+eca09f6a2628440baf0becdca0a62995,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:22:28.903047+00:00
+eca09f6a2628440baf0becdca0a62995,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:23:03.693954+00:00
+eca09f6a2628440baf0becdca0a62995,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:24:09.267568+00:00
+eca09f6a2628440baf0becdca0a62995,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:24:55.550861+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:26:53.744583+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:26:55.468133+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T12:27:10.905789+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:27:13.799522+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:27:37.546774+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:28:32.126368+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:29:46.570928+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:30:37.781679+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:32:21.300003+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:33:08.030178+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:34:06.669656+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:34:50.393668+00:00
+fe9b6349f73e4be8bb59d919a0ffb38b,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T12:35:50.606052+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:02:22.151500+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:02:24.823619+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:02:58.058850+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:03:01.888872+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:03:59.532562+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:04:36.920177+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:05:34.771281+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:06:13.068321+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:07:13.481388+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:08:16.060698+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:09:22.648443+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:10:36.233824+00:00
+b064b12a6eaf4afc93a1b8c627b00ab0,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:11:33.097009+00:00
+f3882fb3c34f4b3595676ac1dff6e4cd,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:27:04.204262+00:00
+f3882fb3c34f4b3595676ac1dff6e4cd,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:27:07.283881+00:00
+f3882fb3c34f4b3595676ac1dff6e4cd,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:27:19.106142+00:00
+f3882fb3c34f4b3595676ac1dff6e4cd,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:27:23.574457+00:00
+f3882fb3c34f4b3595676ac1dff6e4cd,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:28:04.319906+00:00
+f3882fb3c34f4b3595676ac1dff6e4cd,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:28:21.674611+00:00
+f3882fb3c34f4b3595676ac1dff6e4cd,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:29:17.218234+00:00
+71de4da3f5e14653a173f741b9a73ac8,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:33:30.253009+00:00
+71de4da3f5e14653a173f741b9a73ac8,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:33:33.442316+00:00
+71de4da3f5e14653a173f741b9a73ac8,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:33:42.606998+00:00
+71de4da3f5e14653a173f741b9a73ac8,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:33:46.668905+00:00
+71de4da3f5e14653a173f741b9a73ac8,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:34:43.370185+00:00
+71de4da3f5e14653a173f741b9a73ac8,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:35:36.617949+00:00
+71de4da3f5e14653a173f741b9a73ac8,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:36:57.026835+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:38:25.192433+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:38:28.136011+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:38:44.457883+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:38:48.008000+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:39:31.931178+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:39:55.997740+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:40:15.876253+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:41:44.757393+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:42:13.007647+00:00
+c2a41fe1838e4107b9bbb71702a0e3d6,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:43:01.113313+00:00
+dc148a617bff42ddb83778c624fc6d34,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:44:19.179889+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:44:22.061496+00:00
+dc148a617bff42ddb83778c624fc6d34,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:44:31.717230+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:44:35.978671+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:45:34.336223+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:46:12.833150+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:47:07.527588+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:47:39.900423+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:48:35.467965+00:00
+dc148a617bff42ddb83778c624fc6d34,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:49:09.165702+00:00
+bfa992acdccb46f894de7a0dd6edffc9,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:50:34.183393+00:00
+bfa992acdccb46f894de7a0dd6edffc9,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:50:37.128530+00:00
+bfa992acdccb46f894de7a0dd6edffc9,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-22T15:50:57.665889+00:00
+bfa992acdccb46f894de7a0dd6edffc9,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:51:01.605389+00:00
+bfa992acdccb46f894de7a0dd6edffc9,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:51:42.560626+00:00
+bfa992acdccb46f894de7a0dd6edffc9,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:53:24.354721+00:00
+bfa992acdccb46f894de7a0dd6edffc9,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:54:15.443690+00:00
+bfa992acdccb46f894de7a0dd6edffc9,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:55:06.237216+00:00
+bfa992acdccb46f894de7a0dd6edffc9,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-22T15:57:16.487392+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T06:36:50.356415+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:36:53.095797+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T06:37:14.618971+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:37:18.558701+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:38:01.262932+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:38:23.986663+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:39:22.958924+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:40:45.817958+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:41:12.129144+00:00
+48a07d07a3c345b0b1d0bae5d8e1c1f8,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:41:35.273080+00:00
+74bfdf4bf82840a9b19e5211b116e511,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T06:43:31.923786+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:43:34.999663+00:00
+74bfdf4bf82840a9b19e5211b116e511,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T06:43:53.526701+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:43:57.325081+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:44:30.996386+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:45:20.352564+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:46:04.894065+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:48:09.102631+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:49:46.694438+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:50:38.302158+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:51:40.665377+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:52:35.979421+00:00
+74bfdf4bf82840a9b19e5211b116e511,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:53:09.442497+00:00
+164c01c5554049909fc778bd9b1d0923,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T06:54:46.304911+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:54:49.026038+00:00
+164c01c5554049909fc778bd9b1d0923,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T06:55:04.618624+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:55:08.131216+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:56:50.938790+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:57:16.712791+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:58:13.886729+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T06:59:08.376039+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:00:10.721043+00:00
+164c01c5554049909fc778bd9b1d0923,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:01:08.480638+00:00
+e46630336bf94cf7ba5841c433b77158,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T07:02:46.983769+00:00
+e46630336bf94cf7ba5841c433b77158,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:02:49.973549+00:00
+e46630336bf94cf7ba5841c433b77158,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T07:02:59.863849+00:00
+e46630336bf94cf7ba5841c433b77158,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:03:03.884088+00:00
+e46630336bf94cf7ba5841c433b77158,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:03:41.783714+00:00
+e46630336bf94cf7ba5841c433b77158,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:04:27.031417+00:00
+e46630336bf94cf7ba5841c433b77158,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:05:06.451714+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T07:07:26.352105+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:07:28.175090+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T07:07:39.431645+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:07:42.594783+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:08:20.398768+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:08:42.312091+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:09:19.381020+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:10:05.945704+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:11:21.237315+00:00
+ce76cbb0a5fc4ebd8ed0a258b0f6ae22,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:11:50.952668+00:00
+7cef3fd9e3c94cc29b877610a6d04883,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T07:50:56.520486+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:50:58.184842+00:00
+7cef3fd9e3c94cc29b877610a6d04883,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T07:53:39.536524+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:53:41.804307+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:54:34.326603+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:55:08.436827+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:56:03.307085+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:56:43.244679+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:57:48.780810+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T07:58:34.860707+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:00:06.380906+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:01:16.962743+00:00
+7cef3fd9e3c94cc29b877610a6d04883,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:02:26.802745+00:00
+b082b5f465bf4ef0b42588c67c71ea28,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T08:04:40.807085+00:00
+b082b5f465bf4ef0b42588c67c71ea28,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:04:43.504716+00:00
+b082b5f465bf4ef0b42588c67c71ea28,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T08:04:53.968904+00:00
+b082b5f465bf4ef0b42588c67c71ea28,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:04:57.241487+00:00
+b082b5f465bf4ef0b42588c67c71ea28,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:05:49.041563+00:00
+b082b5f465bf4ef0b42588c67c71ea28,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:06:12.183332+00:00
+b082b5f465bf4ef0b42588c67c71ea28,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:06:42.902651+00:00
+3a0fca92c9b4423ab4790e7494c819af,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T08:07:39.588900+00:00
+3a0fca92c9b4423ab4790e7494c819af,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:07:41.855727+00:00
+3a0fca92c9b4423ab4790e7494c819af,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T08:07:54.681185+00:00
+3a0fca92c9b4423ab4790e7494c819af,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:07:58.507125+00:00
+3a0fca92c9b4423ab4790e7494c819af,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:08:23.460989+00:00
+3a0fca92c9b4423ab4790e7494c819af,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:09:11.588804+00:00
+3a0fca92c9b4423ab4790e7494c819af,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:09:38.109835+00:00
+9d423bd938374318bfd4e9467450a4e1,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T08:10:30.650434+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:10:33.020087+00:00
+9d423bd938374318bfd4e9467450a4e1,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T08:10:41.662378+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:10:45.929644+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:11:26.678562+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:12:07.275164+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:12:49.498594+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:13:23.592323+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:14:18.909376+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:14:52.783673+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:15:23.914358+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:16:43.667291+00:00
+9d423bd938374318bfd4e9467450a4e1,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T08:17:19.216894+00:00
+7470c9b056614c41bc19f9297914f632,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T10:41:34.144924+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:41:36.066599+00:00
+7470c9b056614c41bc19f9297914f632,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T10:42:43.668062+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:42:45.889075+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:43:39.842652+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:44:21.023312+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:45:49.611975+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:46:32.276234+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:47:42.253274+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:48:37.371077+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:49:24.177127+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:50:46.559471+00:00
+7470c9b056614c41bc19f9297914f632,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:51:20.041424+00:00
+592802f605574c64a9c7c8e95b7ef083,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T10:52:10.240176+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:52:11.765080+00:00
+592802f605574c64a9c7c8e95b7ef083,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T10:52:19.737343+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:52:22.320295+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:53:30.914971+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:53:53.847914+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:54:30.613834+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:56:26.629078+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:57:02.869435+00:00
+592802f605574c64a9c7c8e95b7ef083,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:57:36.894541+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T10:58:51.441991+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:58:52.973429+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T10:59:09.058272+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:59:11.660585+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T10:59:43.211491+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,False,503,"HTTP 503 from openrouter: {
+  ""error"": {
+    ""message"": ""Provider returned error"",
+    ""code"": 503,
+    ""metadata"": {
+      ""raw"": ""{\""error\"":{\""message\"":\""content safety screening is temporarily unavailable\""}}"",
+      ""provider_name"": ""Nvidia"",
+      ""is_byok"": false
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1798023637-53BG0WrrZJoNkbepixWU)",2026-12-23T11:00:32.088615+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,2,True,200,,2026-12-23T11:00:34.818987+00:00
+1ec39d3a3ea843bba5962ff7f34100ec,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:01:03.628895+00:00
+4b6cc571ca614ad0ab75931e0020824a,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T11:02:10.496154+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:02:12.010106+00:00
+4b6cc571ca614ad0ab75931e0020824a,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T11:02:21.582978+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:02:24.214333+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:03:04.454351+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:04:02.567334+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:05:09.381061+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:06:00.803198+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit"",
+    ""code"": 429,
+    ""metadata"": {
+      ""headers"": {
+        ""X-RateLimit-Limit"": ""50"",
+        ""X-RateLimit-Remaining"": ""0"",
+        ""X-RateLimit-Reset"": ""1798070400000""
+      },
+      ""limit_source"": ""openrouter_free_tier_daily"",
+      ""remedy_hint"": ""Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit."",
+      ""provider_name"": null
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1798024034-ytL9F2gPieLi6nEBV5HA)",2026-12-23T11:07:08.167986+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,2,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit"",
+    ""code"": 429,
+    ""metadata"": {
+      ""headers"": {
+        ""X-RateLimit-Limit"": ""50"",
+        ""X-RateLimit-Remaining"": ""0"",
+        ""X-RateLimit-Reset"": ""1798070400000""
+      },
+      ""limit_source"": ""openrouter_free_tier_daily"",
+      ""remedy_hint"": ""Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit."",
+      ""provider_name"": null
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1798024037-5CVsKPy5pViaLXlg3lyE)",2026-12-23T11:07:11.190248+00:00
+4b6cc571ca614ad0ab75931e0020824a,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,3,False,429,"HTTP 429 from openrouter: {
+  ""error"": {
+    ""message"": ""Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit"",
+    ""code"": 429,
+    ""metadata"": {
+      ""headers"": {
+        ""X-RateLimit-Limit"": ""50"",
+        ""X-RateLimit-Remaining"": ""0"",
+        ""X-RateLimit-Reset"": ""1798070400000""
+      },
+      ""limit_source"": ""openrouter_free_tier_daily"",
+      ""remedy_hint"": ""Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit."",
+      ""provider_name"": null
+    }
+  },
+  ""user_id"": ""user_3CIMCC1xflkmtXTIciLYcE5fRfm""
+} (Request ID: gen-1798024042-GDdBRun8XrNKmjs6syYe)",2026-12-23T11:07:16.323406+00:00
+4c47da56b0fc405a932cac40c1df0b30,tavily,disambiguation_search,https://api.tavily.com/search,1,True,200,,2026-12-23T11:09:53.160976+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,disambiguation_llm,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:09:54.004485+00:00
+4c47da56b0fc405a932cac40c1df0b30,tavily,research_search,https://api.tavily.com/search,1,True,200,,2026-12-23T11:10:06.914493+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,classification,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:10:09.132579+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:10:50.789682+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:11:24.683759+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:12:22.779935+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:14:10.164312+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:15:01.781459+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:16:27.689300+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,email_draft,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:16:56.977433+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,quality_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:18:07.831735+00:00
+4c47da56b0fc405a932cac40c1df0b30,openrouter,grounding_check,https://openrouter.ai/api/v1/chat/completions,1,True,200,,2026-12-23T11:19:21.915674+00:00

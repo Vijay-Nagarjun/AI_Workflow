@@ -1,0 +1,66 @@
+{
+  "company": "Sun Pharmaceutical Industries Ltd",
+  "descriptor": "Indian multinational pharmaceutical company headquartered in Mumbai, India; the largest pharmaceutical company in India and a leading global manufacturer of generic and specialty medicines.",
+  "timestamp": "2026-12-22T12:13:37.682140+00:00",
+  "search_results": [
+    {
+      "title": "SUN PHARMA",
+      "url": "https://tavily.com/knowledge/company/B93we5xDhagm",
+      "content": "# SUN PHARMA\nWebsite: www.sunpharma.com\nLegal name: Sun Pharmaceutical Industries, Ltd.\nAlso known as: sun pharmaceutical\nIndustry: Pharmaceutical Manufacturing\nHeadquarters: Mumbai, Maharashtra, India\nLinkedIn: www.linkedin.com/company/sun-pharma \u00b7 2,505,926 followers\n\nDescription: Sun Pharma is the world's fourth-largest speciality generic pharmaceutical company and No. 1 in India. We provide high-quality, affordable medicines trusted by customers and patients in over 100 countries. [...] \n## Locations\n- Headquarters: Sun House, CTS No. 201 B/1, Western Express Highway, Goregaon East, Mumbai, Maharashtra 400063, IN\n- Offices:\n  - Sun House, CTS No. 201 B/1, Western Express Highway, Goregaon East, Mumbai, Maharashtra 400063, IN\n  - CTS No. 201 B/1; Mumbai, Maharashtra 400063, India\n## Similar companies\ncipla, glenmark, dr.reddy's, ranbaxy, lupin, aurobindo pharma, cadila pharmaceuticals, biocon\n\nLast updated at: 2026-11-15"
+    },
+    {
+      "title": "Sun Pharma",
+      "url": "https://en.wikipedia.org/wiki/Sun_Pharma",
+      "content": "# Sun Pharma\nIndian multinational pharmaceutical company\n- Type: Public\n- Traded as: BSE: 524715; NSE: SUNPHARMA; BSE SENSEX constituent; NSE NIFTY 50 constituent\n- ISIN: INE044A01036\n- Industry: Pharmaceuticals\n- Founded: 1983\n- Founder: Dilip Shanghvi\n- Headquarters: Mumbai, Maharashtra,; India\n- Area served: Worldwide\n- Key people: Dilip Shanghvi (MD) [...] \nSun Pharmaceutical Industries Limited (d/b/a Sun Pharma) is an Indian multinational pharmaceutical company headquartered in Mumbai. It manufactures and sells pharmaceutical formulations and active pharmaceutical ingredients (APIs) in more than 100 countries. It is the largest pharmaceutical company in India and the fourth largest specialty generic pharmaceutical company in the world.\n\nAround 70% of Sun Pharma\u2019s revenue is generated from international markets."
+    },
+    {
+      "title": "Sun Pharmaceutical Industries Limited Market Cap and Rank",
+      "url": "https://value.today/index.php/company/sun-pharmaceutical-industries",
+      "content": "# Sun Pharmaceutical Industries Limited\n## About Sun Pharmaceutical Industries Limited\nSun Pharmaceutical Industries Limited (d/b/a Sun Pharma) is an Indian multinational pharmaceutical company headquartered in Mumbai. It manufactures and sells pharmaceutical formulations and active pharmaceutical ingredients (APIs) in more than 100 countries. It is the largest pharmaceutical company in India and the fourth largest specialty generic pharmaceutical company in the world."
+    },
+    {
+      "title": "Sun Pharma - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sun_Pharmaceutical_Industries_Ltd",
+      "content": "# Sun Pharma\nSun Pharmaceutical Industries Ltd)\n\nSun Pharmaceutical Industries Limited\n\nTypePublic\n\nISININE044A01036\n\nIndustryPharmaceuticals\n\nFounded1983\n\nFounderDilip Shanghvi\n\nHeadquartersMumbai, Maharashtra, India\n\nArea served\n\nWorldwide\n\nKey peopleDilip Shanghvi (MD)\n\nProducts\n\nRevenueIncrease \u20b958,462 crore (US$6.2 billion)[\\[1\\]](#cite_note-sunpharma_fy26-1) (2026)\n\nIncrease \u20b917,731 crore (US$1.9 billion)[\\[1\\]](#cite_note-sunpharma_fy26-1) (2026) [...] Sun Pharmaceutical Industries Limited (d/b/a Sun Pharma) is an Indian multinational pharmaceutical company headquartered in Mumbai. It manufactures and sells pharmaceutical formulations and active pharmaceutical ingredients (APIs) in more than 100 countries.[\\[4\\]](#cite_note-4) It is the largest pharmaceutical company in India and the fourth largest specialty generic pharmaceutical company in the world.[\\[5\\]](#cite_note-Business_Standard_India-5)[\\[6\\]](#cite_note-Sun_Pharma_Industries-6)"
+    },
+    {
+      "title": "Top 10 Pharma Manufacturing Companies In India: Your Best Partner",
+      "url": "https://www.indoramapharma.in/top-10-pharma-manufacturing-companies-in-india",
+      "content": "# Top 10 Pharma Manufacturing Companies In India: Leading The Way\n## List of Top 10 Pharma Manufacturing Companies In India\n### 2. Sun Pharmaceutical Industries Ltd.\nSun Pharmaceutical Industries Ltd., established in 1983 and based in Mumbai, holds the distinction of being India\u2019s largest pharmaceutical company and the fourth-largest globally in the realm of generic pharmaceuticals. Their expertise lies in the creation of medications. With an extensive presence, operating in over 100 countries with over 40 manufacturing units, Sun Pharma plays a pivotal role in the global supply of medicines, contributing significantly to healthcare worldwide."
+    }
+  ],
+  "classification": {
+    "account_type": "Enterprise End-User",
+    "fit_strength": "weak",
+    "platforms": [],
+    "pain_point": "Weak fit (unverified): The sources identify Sun Pharma as a large pharmaceutical manufacturer operating in 100+ countries with 40+ manufacturing units and \u20b958,462 crore (US$6.2 billion) in 2026 revenue, but they do not mention SAP, Salesforce, NetSuite, D365, ServiceNow, Workday, or any enterprise software implementation, use, or integration.",
+    "decision_maker_title": "Chief Information Officer (CIO)",
+    "recent_signal": "Reported 2026 revenue of \u20b958,462 crore (US$6.2 billion) and operates 40+ manufacturing units across 100+ countries; company profile last updated November 2026."
+  },
+  "email": "Sun Pharmaceutical operates 40+ manufacturing units across 100+ countries from its Mumbai headquarters. Rolling out or changing enterprise systems at that scale is rarely straightforward.\n\nLab0 builds AI agents that cut enterprise software implementation time from months to days by handling discovery, planning, configuration, testing, and change requests for SAP, Salesforce, NetSuite, D365, ServiceNow, and Workday.\n\nGiven your 40+ manufacturing units across 100+ countries, is enterprise implementation work on your radar?",
+  "quality": {
+    "specificity_score": 7,
+    "relevance_score": 3,
+    "tone_score": 6,
+    "generic_phrases_flagged": [
+      "Rolling out or changing enterprise systems at that scale is rarely straightforward.",
+      "cut enterprise software implementation time from months to days",
+      "is enterprise implementation work on your radar?"
+    ],
+    "blocking_issues": [
+      "The email presumes Sun Pharma runs, implements, or is struggling with enterprise platforms (SAP, Salesforce, NetSuite, D365, ServiceNow, Workday) despite a weak account fit verdict; no account intelligence supports an active enterprise implementation need."
+    ],
+    "suggested_improvement": "Rewrite as a modest, exploratory note that references the global manufacturing footprint without assuming enterprise software implementation, or defer until research confirms a relevant platform initiative.",
+    "relevance_capped": false,
+    "relevance_score_raw": null
+  },
+  "grounding": {
+    "ungrounded_claims": []
+  },
+  "regeneration_rounds": 3,
+  "final_validation_passed": false,
+  "fit_strength": "weak",
+  "ready_to_send": false,
+  "needs_review": true,
+  "email_skipped": false
+}
